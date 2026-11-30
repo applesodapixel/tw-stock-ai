@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T03:31:18+08:00",
+  "updated_at": "2026-12-01T07:27:47+08:00",
   "bias": "中性",
   "confidence": 52,
-  "score": -0.35,
+  "score": 0.35,
   "markets": [
     {
       "label": "S&P 500",
@@ -25,87 +25,87 @@
   ],
   "headlines": [
     {
-      "title": "野村上調AI伺服器展望 台積電CoWoS產能2027年估增八成 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qbEZTa2k2di1tbnVublYwVFR0TjhsRFNTZ1pJQkF4bWxxNnJkWEtrMjc4enJFSU1IZEppSWwzMHBkWTRJb2dxYUVGRzlSRWg4YzJLS2Rqcm54RW1kY3J2X2I3R3pzV29seTM0Vm42WHJ1WHI2T0dmZk1B?oc=5",
-      "published": "Fri, 27 Nov 2026 09:55:00 GMT",
-      "source": "BigGo 財經",
-      "impact": 0
-    },
-    {
-      "title": "【美股盤前1125】費半重挫？新一輪關稅措施再來？｜豐雲學堂 2026 年 11 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNM1BBVmJNVU4tc1hudy1uOUpUNFhCTWc2c19qamc5a1JBdlg0WTRRd29wUFBUNVZ1aG1qNWQ3bWlFc29qTDBhWUJ4VmFhNC1WemZTdm1vWE4yc3pCVFo5T1hpdFV4NkhTdVA4OFpSdEVhSTJxUHJydzlwOVdxOUdOTFBVNVNkd3BJdGl1UWthQTJTVVpncDdmUHlBemlSVHdGaGx2Nk8yVUl4RnlIZXJvWURYcVpOV3VobzNyRUEwVDJicl9kbDVQSlg1R1BhR21JOWx4VHh2MnF4SFpGUnpmZW9TRklFbGlacWRmbGpNTVZkTnZhMGJjMG1YOWFNdTdiWl9Qa2p3aTc3TWVxM1l4TjRXMU5hVDRCZmNnZWxianBsVDJnNTVkbVF2WkV6ZXFLd1lDeS1kNGMxM1M4WEZLdGc1TVRta2pDWGoxTDNPTnoxM2VxcWxMeTRSdw?oc=5",
-      "published": "Fri, 27 Nov 2026 07:08:01 GMT",
-      "source": "永豐金證券",
-      "impact": -1
-    },
-    {
-      "title": "《大行》野村：明年亞洲AI伺服器前景穩健惟2028年或現風險美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGN2Zlo2WGI3cDE1cXRqNU5yS2pDajJRY2Z5NjQ3VW1seTlLd0xzbVYwQUREcHQ0NEp0Y1ZFdHBlcGpyTUtrSnBqdUhzbjlVRkJNVXVNaWk1U0N2RWFwZUZfb2JXV3luLVljUHVkMkl6RldtU1hHTUMyN0VDUmJMZnptTXNKNzBCUjBz?oc=5",
-      "published": "Fri, 27 Nov 2026 08:36:00 GMT",
-      "source": "AAstocks",
-      "impact": 0
-    },
-    {
-      "title": "因美國收緊晶片遠端存取限制 Nvidia 凍結東南亞四國 AI 伺服器出貨 - Hypebeast",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWdwWGk1WFEwcFdySmRKaURndjNURi1MbHZsem5mSHp0LVBDMWs5d3ZtcUtSc0lKZFBpdUVQVHhQTHBsd0NJeEdSWkZmZFA4eWVLUkM5bHd1cDRjb0VqdkFvemVuT3VRTGI4NFpBU25NenRuV3Q5YzY0aE9XMUZMb3ZqT0NCQQ?oc=5",
-      "published": "Fri, 27 Nov 2026 10:30:57 GMT",
-      "source": "Hypebeast",
-      "impact": 0
-    },
-    {
-      "title": "在Velio可以買到Hyperliquid上沒有的AI資產 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KSWlvV0Vvc2JJUk9ZUVpObDA5ZE90T09POFlqUFdnQnBQa2dVN2FEeUFMMlFQUGgxYkdMS0xURldHNVNWUEI1Q3c3cm93bGc?oc=5",
-      "published": "Fri, 27 Nov 2026 14:00:10 GMT",
-      "source": "鉅亨網",
-      "impact": 0
-    },
-    {
-      "title": "美國出口新制上路！輝達喊卡對東南亞4國出貨伺服器 圍堵中國取得AI晶片 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPZmFSeHFVU0JnQlZOVUk2ZVhsMXV3NEpxekpHZ0N0ZGNKbUItM1dtUGtNOU80c2FTalRsbkJXRHBhcU9HSDRfVThCNWdOc1ZwMnIwLWZ3RTdGQWZsbndFS2tFTjh1UzYwRjduY0xEU2VoNkdBZkxGanBCNGpLQ3pwUlBQcWVmWWJPTG9iTXl1Yy1DbVl4N3BSU3FVVk9xNHVqUlU5NkxUWUp1NUhwU1NfeGJGU2lnSmo4a3poeUcwT0FWRndJNmdBb2lyd1NoLUE5RWU3aUs0bDhRcHJsQm1QMjg3czh5emdXbXpUV2ZYVVpLR3N6Z1AyVjZWUzFqSU51bHE5eDU1dnRPMWtveklMR0lnU05HZTFmMnlZVVJnR3R2TGpmNEZ3ekNDRzNIUmEtUkFscVlVZmxzTy1ndDRncUNDcWV6RlhfU2o5VUUtSXlaeU9lY1MtcGtKMlYycGNkbHlhb0xwbHlYRlZJQzlaX3RoaVVuU2RGOGtwV1hoYTJaYzJrR0g2TzRUWEtEUTBvV2ptYV90VTVuREE3UUFLekFzQU9lOHVpb1VCanNKZzVIemRRVlZha0FuVEtJZnEyQmNaRjljQUFHUQ?oc=5",
-      "published": "Thu, 26 Nov 2026 11:12:00 GMT",
+      "title": "AI伺服器遭爆流入中國！技嘉喊冤「我們也是受害者」...股價仍重挫逾6% - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPSC12UElTTXVxeDZZMDRkQ3RVWDlJVS1nZjRSY0hpX1EwQ0RLRUVMM1FnVHAxYlBGYVpqNV9rNDl2MFh5WWMyUjNtMm9VSHd6YkNhcVNKT1JqbXBGY3pETjFPYWU1RXFPenRsQnpTM3lVaVpTbUxfOU80eFVWRklrN0JRY0x6S0ZFM0tnQ1h3SDVsel9kcFpjNWlCZnlHY0VJLUNWa3owbnFQTnFENVBXeGoyYklFX1dfZ1Y4eFJHSVZydWFlLVVzRWdodXlrUXVjTzRfeWx1alhMWGs3V2liT29XbE82N20wTEpBS2pudExJQTN3WmpQVGpjMlBhTURoY0ZBVEl0R21iTjZWZWJRVExiek1sNUdYeWw1YVdVcnZtX3NDai1mRWJtREhMNXJrVTBpTGxzbE5PYllJWHdaeUQxWE5qUmotb1doV0kyb1FhU3FvV3lVb3ZOMkZPb0JHQVhNRlZzaWxBQm5KSnB3TTZpMkJ0MUFaS1lXSnpiVjlHLUFIeE5KRTlWd3ZwYVhTcUtiYVhMYVBhZEVmR2I5SnVkQXlodG9SazA4TzFhX3JYdGdPRjItZHk3QQ?oc=5",
+      "published": "Mon, 30 Nov 2026 03:40:58 GMT",
       "source": "Yahoo股市",
       "impact": 0
     },
     {
-      "title": "禁運AI晶片暗渡陳倉？Nvidia黑威硬闖中國資料中心、全球監管火線升溫 - 美股放大鏡",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWdGZUp3WTdjWXk2ek1nTy1vNzVGdDRqQm5GM0RwdlAwTEY4SnhQaHNHeHhTQ01HZXhtcldmclVEZ1FiaVNuNWZxTHE2RVdxNXFSaGFXeTlKNkJKZy1GMk9uc2FNQ1B6MUNhMHo1OTkxWmpaVDJ1c2NSNEZUbnZMQ053Sjh1d3lQQjFCYnd5VmZ3NHg3?oc=5",
-      "published": "Fri, 27 Nov 2026 13:00:28 GMT",
-      "source": "美股放大鏡",
+      "title": "AI伺服器賣到缺貨、股價卻慘摔腰斬！戴爾、慧與、ADI的「訂單陷阱」有多深？ - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EcE9wd3RPWmtlQjlDal8ybHRCNlNJZ0szekRJYmxyamt4RnVRUFpfV3BFSVAyTXNTdFUwV2ZHRWtONU5ZczBXV0pBQ2ZuYjA?oc=5",
+      "published": "Mon, 30 Nov 2026 09:20:04 GMT",
+      "source": "鉅亨網",
       "impact": 0
     },
     {
-      "title": "AI晶片出口風暴延燒東南亞 Nvidia緊急封鎖伺服器出貨、投資人情緒兩極化 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0JmZ00yN2JGVDhjbnNMaTNmSmVQbnZJbDVSZ3NPeHNySjBPSFNMMGVocjFvYTc0dGZhazlGS3d2RUxNMV9QeEtISmYzRkFBRWxyRW5nTUhLY1VvWUlUWGh5cmY1MWVyT0RHb2tVQ1NXbUZ1cS0yanRHMGhYNjEtZjZmUUt4Wll3SDJwNDR3?oc=5",
-      "published": "Thu, 26 Nov 2026 21:00:20 GMT",
-      "source": "CMoney投資網誌",
+      "title": "技嘉AI風暴1》輝達AI伺服器從大馬流入中國？股價爆量重挫 - 民報",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nd0VIdklkV1RwT2E1Mmc3VWJHWWtoSVZvWmVfR21oRm1PV3FQNXhlMVhBcno4N0lQS3E1SmgwS1k4Ync3VXRhX3d2M3VQV1U0LTZLbHhkV0FjQzA0dm1ORGFDeFg?oc=5",
+      "published": "Mon, 30 Nov 2026 03:09:42 GMT",
+      "source": "民報",
       "impact": 0
     },
     {
-      "title": "2027伺服器展望出爐！黃仁勳回歸 這5家散熱台廠吃香 - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vd2t3TXlGQkF0RGgtR0RGd1ZmYzhNSktWWEtOdFd2bC1KTm9rQW5Tb0IwZ1l1clQzaW4wQzI5VUtEeGpPVVlPLUpsNA?oc=5",
-      "published": "Fri, 27 Nov 2026 07:30:38 GMT",
-      "source": "三立新聞",
+      "title": "仁寶攜SemiAnalysis 打造符合實際部署需求平台 - 台視全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFpLQ1VuaTN0N2lHS1NJaGFBUTFGaXNDMGhzenRNUWlFb2F2RXdhMUpfclhYMDVSOExnaTJueXZ3YmhIdU5tejNoc2NoSXcwY1psblY2NHNoZVA1dkRBLTliYXhxU0xOWmVsaHZ4RGhsbmRGYXV5RTdBbnJ6Y2M2OWdxUm9LUXFrU2QwVDNldzBIZw?oc=5",
+      "published": "Mon, 30 Nov 2026 10:05:58 GMT",
+      "source": "台視全球資訊網",
       "impact": 0
     },
     {
-      "title": "NVIDIA東南亞禁令衝擊區域雲端！解析美商務部遠端算力新規與供應鏈佈局 - Mashdigi",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54dEY2Z0F4VTczVndqb2ZIWkF0bXk5Qm50bDFxNFVGb2pTcXFSM0pWV0ZuMHNSa0cxZmF5YktFbF9WZU93d2hVMjUzUm1xejJ6bWMyNG5SV0NZV3RCOVA2aTFoQXFjdE1vYmk1SGdySUxPR2NlUVhRWg?oc=5",
-      "published": "Fri, 27 Nov 2026 02:12:24 GMT",
-      "source": "Mashdigi",
+      "title": "輝達GB300流入中國疑雲 技嘉喊冤：我們也是受害者 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PSVc3aXBRUk9zRXhCRjBoUEZBRzBIcFZobnJrOUFQclQ5b0ZEaW9wTVpuUEVsXzJ2ejNzby1NckZaeTdzSVI0SW5SV1gtZV9BUDBONFFR0gFbQVVfeXFMTUU3Nnhkc0VuMWlNb3hiU3dPYTZ4Z1Z5RGhFMlFqeHhYU1l3Y3lFRS1QX24tX2NHeVdRdDktN3BVUHhSbnZta1FrOEc0VHNWdExyTzEyaVRaNS05TQ?oc=5",
+      "published": "Mon, 30 Nov 2026 21:30:00 GMT",
+      "source": "自由財經",
       "impact": 0
     },
     {
-      "title": "TrendForce 下修 DRAM 漲價預估，台積電也會跟著降溫嗎？ - 口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XOFhOZTFZMmN5VVdVMUI0YVhuWHpva05kY0tBUS16XzZoNWZwRmF3X3dLNlIwbk9zOFNsZzVOSWwxV1FSSE00Vnd4RmVmUF9LZ2NFT01fZm9hWUNVOXlCcFd0UnFxdw?oc=5",
-      "published": "Thu, 26 Nov 2026 02:50:28 GMT",
+      "title": "三星2奈米策略佈局：搶攻亞馬遜與Google伺服器CPU訂單的翻身關鍵 - mashdigi.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FbXlqcldsbkNqTzV0VkMxcExPbFNRZmtsdVVIYk5raEN1S3d4RWh1Y3FMX3JKZWRLWUhJSlo3LUg5anFZelVGRWs4bXFlbVhIQUd6dEc1eW1zZWtMdDh5UGFEbktJNDZvc3c?oc=5",
+      "published": "Mon, 30 Nov 2026 19:40:56 GMT",
+      "source": "mashdigi.com",
+      "impact": 0
+    },
+    {
+      "title": "仁寶攜手研究機構 SemiAnalysis 伺服器SGX30-2支援其運算需求 - 知新聞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13d3VjOG5IcmdaYjlOLW9oakdMV0hCU3Nob20xM2RSRU1pVTJjeUIwV0pNYXc4YXpLWWlVY1pZTlNHMHZGWFNBRXZaeXdlU1ZzSElsekowNG1pMDcxNVR6ZGtoWjhGdkMzZ3Z1WU9aOA?oc=5",
+      "published": "Mon, 30 Nov 2026 11:01:00 GMT",
+      "source": "知新聞",
+      "impact": 0
+    },
+    {
+      "title": "輝達GB300伺服器流入中國？台灣技嘉：樣本出貨合規、若客戶違約將停止供貨 - Taiwan News",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZHF1ZlM2MTJLZ2NiVEtRZFNoZlFybk04dWhod1B4RHB3OXlVbFdaY2d5N2Q4dnJOYkRURDI1RS1oM25NdkhQdkNRYVpDT2hpRDQ1Q0NnUFI?oc=5",
+      "published": "Mon, 30 Nov 2026 08:46:00 GMT",
+      "source": "Taiwan News",
+      "impact": 0
+    },
+    {
+      "title": "AI行情進入下半場！00407A不只瞄準台積電 鎖定散熱、PCB供應鏈成長商機 - 東森電視",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZW9FeVkyZ3kxWjh4SWVGMkFxNXpwcmlCTG5DcV96VW85V1BGM1A3alQ5VlA3VWx0ZVVaa2drNkFzbXJrU2ZrR0dKY1JONGt5OERYQ0x3?oc=5",
+      "published": "Mon, 30 Nov 2026 08:50:00 GMT",
+      "source": "東森電視",
+      "impact": 0
+    },
+    {
+      "title": "美科技股報復性反彈，台股開盤多頭氣盛緊盯權王台積電與外資籌碼轉折 - TechNews 科技新報",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRTFBSGdiOTBwZVF2LW5Sc29RSlpUX0NsYkhtZDROT2JBaDlHOUh6MzNfREJOX3oxek9ZM0xPRUZJdXFmOVVUYUpSbnBkZi1PR3VQOWdLTXIzLTFDUlpNWndnVzJVbGJEUWxCQWtqZFhVVHpSMEtuMzM4RnUwVjBtQU0tbTN5ZUxyZHZkT2hUeVcwWHJIZi1rZVU0LWZLa0NiSmJxaHl5VnZ6VzllZERtcUdVY1FIV0NBTXN0UnZ2MFk?oc=5",
+      "published": "Mon, 30 Nov 2026 02:00:48 GMT",
+      "source": "TechNews 科技新報",
+      "impact": 1
+    },
+    {
+      "title": "技嘉捲輝達GB300伺服器流中疑雲！急開記者會喊「我們也是受害者」 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOTVFPdlJNVXJhZ0tTMUV4dkhxSU9tRzdJNW44RFFKbmtPVGZTNzlHZ3ZHTm9PNUN0eVNZbm9sZWkxal9JalhNSHlwa3BHLTBUWThxcjhDOElMWXlRTTRobDFfcEY4b0hwRFBvNkRGMmVsZ1JzU1dhVFU2NEF5c1VRUWwtcmVpWWpwbzQ5eVFRcFRObllKSXdveUJFXzJPUDlMZjBQQ0RrVDZoWnRXNW5aM2J5R0taaXlpTUFBeDN4Tkk0WkxWRVluc1lQams2bGk5Nl9aMy15eXV4NGx6eVpwbndwNlpyaGk4QlJpVWF1TnRUUWI3VnFCTUJsSEFOMHl2ejd6UzI3Um9OdEVua18zVkVqU3BiR3M2M3huaGtfRHhZXzlDNXdJNjRmcVNDbWdYMk1NdEZKbGpHMWk1cjZqVWtwLVMySmVtWUpsZWowU3BKTk9mek93TTBZazNfNUFrR0ZTc0Z6dkdIZ0xHS2s2Y3hkXzJQSjU0VWpjRzVmb0Z0YXJ3V2RnWlZtcWM4T1Ni?oc=5",
+      "published": "Mon, 30 Nov 2026 04:33:20 GMT",
+      "source": "Yahoo股市",
+      "impact": 0
+    },
+    {
+      "title": "戴爾營收翻倍、全年財測再上修，AI 伺服器營收年增 291% - 口袋證券",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLcWdFOU5SSnNFX0RtR2QzSG9nTG5IN0IzczV0elROam5zYUpFZUdyb2xqV1p6YkVDLTZEVmtueW82aTlyclp4clRyYm14WC05TV9uMU52RlJjaDE5Y08taFpDM21NQQ?oc=5",
+      "published": "Wed, 25 Nov 2026 02:57:41 GMT",
       "source": "口袋證券",
-      "impact": -1
-    },
-    {
-      "title": "輝達傳暫停向東南亞4國出貨！美國封堵中國AI算力衝擊擴大 惠譽示警：資料中心投資恐降溫 - FTNN新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBETENtZGZUNnlZRDNmYmV2T005cU5xeU43VUNOSC1lcFRkNFdtVk10d01TU3NsQTNoNGpTRi1SX2tPd2ZRd0NKU2tnMA?oc=5",
-      "published": "Fri, 27 Nov 2026 14:10:00 GMT",
-      "source": "FTNN新聞",
       "impact": 0
     }
   ],
