@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T07:27:47+08:00",
+  "updated_at": "2026-12-02T16:04:25+08:00",
   "bias": "中性",
-  "confidence": 52,
-  "score": 0.35,
+  "confidence": 50,
+  "score": 0.0,
   "markets": [
     {
       "label": "S&P 500",
@@ -25,87 +25,87 @@
   ],
   "headlines": [
     {
-      "title": "AI伺服器遭爆流入中國！技嘉喊冤「我們也是受害者」...股價仍重挫逾6% - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPSC12UElTTXVxeDZZMDRkQ3RVWDlJVS1nZjRSY0hpX1EwQ0RLRUVMM1FnVHAxYlBGYVpqNV9rNDl2MFh5WWMyUjNtMm9VSHd6YkNhcVNKT1JqbXBGY3pETjFPYWU1RXFPenRsQnpTM3lVaVpTbUxfOU80eFVWRklrN0JRY0x6S0ZFM0tnQ1h3SDVsel9kcFpjNWlCZnlHY0VJLUNWa3owbnFQTnFENVBXeGoyYklFX1dfZ1Y4eFJHSVZydWFlLVVzRWdodXlrUXVjTzRfeWx1alhMWGs3V2liT29XbE82N20wTEpBS2pudExJQTN3WmpQVGpjMlBhTURoY0ZBVEl0R21iTjZWZWJRVExiek1sNUdYeWw1YVdVcnZtX3NDai1mRWJtREhMNXJrVTBpTGxzbE5PYllJWHdaeUQxWE5qUmotb1doV0kyb1FhU3FvV3lVb3ZOMkZPb0JHQVhNRlZzaWxBQm5KSnB3TTZpMkJ0MUFaS1lXSnpiVjlHLUFIeE5KRTlWd3ZwYVhTcUtiYVhMYVBhZEVmR2I5SnVkQXlodG9SazA4TzFhX3JYdGdPRjItZHk3QQ?oc=5",
-      "published": "Mon, 30 Nov 2026 03:40:58 GMT",
-      "source": "Yahoo股市",
+      "title": "高階AI伺服器明年出貨估倍增台積晶圓代工市占率逾7成背後數據分析師這麼說- 日報 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yVktoV1pnQS02XzFJcmR5YVZZOGllMzk4OU1pTWt2UHQxRmhiQ253QUt3ZXBWNm1PWU9HQ0JmQnh6V1FQSXJmTkFWS0J6dkxkWFJxcGdkUTdpc1NJOF93?oc=5",
+      "published": "Tue, 01 Dec 2026 19:00:00 GMT",
+      "source": "工商時報",
       "impact": 0
     },
     {
-      "title": "AI伺服器賣到缺貨、股價卻慘摔腰斬！戴爾、慧與、ADI的「訂單陷阱」有多深？ - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EcE9wd3RPWmtlQjlDal8ybHRCNlNJZ0szekRJYmxyamt4RnVRUFpfV3BFSVAyTXNTdFUwV2ZHRWtONU5ZczBXV0pBQ2ZuYjA?oc=5",
-      "published": "Mon, 30 Nov 2026 09:20:04 GMT",
+      "title": "仁寶規劃推出 NVIDIA Vera RTX PRO 伺服器 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11aExkTS1IeG9WWmZ5TG9zWDBVU0o2Wk1faGxvNjhXMENaSVBkVThST3pRRDVndUlpQlVWT0lrSXBiNkhoREZPOVA5cVBQUHRl0gFWQVVfeXFMTk1zbHBpdEVzaWwwcDRmejA5dGVaZlgzMmpiWmQ1cUFTNW1jU3RGWlBwSWJpR2NaVnpTX3NKOXBCaUFnM1VnMTJvYkp1U3pVcHFUVmFlR2c?oc=5",
+      "published": "Wed, 02 Dec 2026 06:41:23 GMT",
+      "source": "UDN",
+      "impact": 0
+    },
+    {
+      "title": "Marvell 說專用 UALink 交換器沒市場了，Astera Labs（ALAB）會受影響嗎？ - 口袋證券",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OVVR0WTdFcG40bThVVlM1TmI0dm1QbkE3cm9iQkVLVmt1Q3hES202U184eG1lTHcyX05obFVVMHdya3hSWHhTYi1HNEtiVko5SER4azlLSkdaczFmYmJockx1a2M2Zw?oc=5",
+      "published": "Wed, 02 Dec 2026 03:04:04 GMT",
+      "source": "口袋證券",
+      "impact": 0
+    },
+    {
+      "title": "慧榮科技加入NVIDIA MGX AI工廠生態系 布局AI伺服器關鍵開機儲存層 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00SkwtY2NqM1lvbVdfVVU3T3p4VmpJaDN2anQyOVBtYkJLWXl1VEk3aGxxeUxHblZvMGVzM0I2cFQ1V3Z2eU9sdkhhRmVBME0?oc=5",
+      "published": "Tue, 01 Dec 2026 04:26:19 GMT",
       "source": "鉅亨網",
       "impact": 0
     },
     {
-      "title": "技嘉AI風暴1》輝達AI伺服器從大馬流入中國？股價爆量重挫 - 民報",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nd0VIdklkV1RwT2E1Mmc3VWJHWWtoSVZvWmVfR21oRm1PV3FQNXhlMVhBcno4N0lQS3E1SmgwS1k4Ync3VXRhX3d2M3VQV1U0LTZLbHhkV0FjQzA0dm1ORGFDeFg?oc=5",
-      "published": "Mon, 30 Nov 2026 03:09:42 GMT",
-      "source": "民報",
-      "impact": 0
-    },
-    {
-      "title": "仁寶攜SemiAnalysis 打造符合實際部署需求平台 - 台視全球資訊網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFpLQ1VuaTN0N2lHS1NJaGFBUTFGaXNDMGhzenRNUWlFb2F2RXdhMUpfclhYMDVSOExnaTJueXZ3YmhIdU5tejNoc2NoSXcwY1psblY2NHNoZVA1dkRBLTliYXhxU0xOWmVsaHZ4RGhsbmRGYXV5RTdBbnJ6Y2M2OWdxUm9LUXFrU2QwVDNldzBIZw?oc=5",
-      "published": "Mon, 30 Nov 2026 10:05:58 GMT",
-      "source": "台視全球資訊網",
-      "impact": 0
-    },
-    {
-      "title": "輝達GB300流入中國疑雲 技嘉喊冤：我們也是受害者 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PSVc3aXBRUk9zRXhCRjBoUEZBRzBIcFZobnJrOUFQclQ5b0ZEaW9wTVpuUEVsXzJ2ejNzby1NckZaeTdzSVI0SW5SV1gtZV9BUDBONFFR0gFbQVVfeXFMTUU3Nnhkc0VuMWlNb3hiU3dPYTZ4Z1Z5RGhFMlFqeHhYU1l3Y3lFRS1QX24tX2NHeVdRdDktN3BVUHhSbnZta1FrOEc0VHNWdExyTzEyaVRaNS05TQ?oc=5",
-      "published": "Mon, 30 Nov 2026 21:30:00 GMT",
-      "source": "自由財經",
-      "impact": 0
-    },
-    {
-      "title": "三星2奈米策略佈局：搶攻亞馬遜與Google伺服器CPU訂單的翻身關鍵 - mashdigi.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FbXlqcldsbkNqTzV0VkMxcExPbFNRZmtsdVVIYk5raEN1S3d4RWh1Y3FMX3JKZWRLWUhJSlo3LUg5anFZelVGRWs4bXFlbVhIQUd6dEc1eW1zZWtMdDh5UGFEbktJNDZvc3c?oc=5",
-      "published": "Mon, 30 Nov 2026 19:40:56 GMT",
-      "source": "mashdigi.com",
-      "impact": 0
-    },
-    {
-      "title": "仁寶攜手研究機構 SemiAnalysis 伺服器SGX30-2支援其運算需求 - 知新聞",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13d3VjOG5IcmdaYjlOLW9oakdMV0hCU3Nob20xM2RSRU1pVTJjeUIwV0pNYXc4YXpLWWlVY1pZTlNHMHZGWFNBRXZaeXdlU1ZzSElsekowNG1pMDcxNVR6ZGtoWjhGdkMzZ3Z1WU9aOA?oc=5",
-      "published": "Mon, 30 Nov 2026 11:01:00 GMT",
-      "source": "知新聞",
-      "impact": 0
-    },
-    {
-      "title": "輝達GB300伺服器流入中國？台灣技嘉：樣本出貨合規、若客戶違約將停止供貨 - Taiwan News",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZHF1ZlM2MTJLZ2NiVEtRZFNoZlFybk04dWhod1B4RHB3OXlVbFdaY2d5N2Q4dnJOYkRURDI1RS1oM25NdkhQdkNRYVpDT2hpRDQ1Q0NnUFI?oc=5",
-      "published": "Mon, 30 Nov 2026 08:46:00 GMT",
-      "source": "Taiwan News",
-      "impact": 0
-    },
-    {
-      "title": "AI行情進入下半場！00407A不只瞄準台積電 鎖定散熱、PCB供應鏈成長商機 - 東森電視",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZW9FeVkyZ3kxWjh4SWVGMkFxNXpwcmlCTG5DcV96VW85V1BGM1A3alQ5VlA3VWx0ZVVaa2drNkFzbXJrU2ZrR0dKY1JONGt5OERYQ0x3?oc=5",
-      "published": "Mon, 30 Nov 2026 08:50:00 GMT",
-      "source": "東森電視",
-      "impact": 0
-    },
-    {
-      "title": "美科技股報復性反彈，台股開盤多頭氣盛緊盯權王台積電與外資籌碼轉折 - TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRTFBSGdiOTBwZVF2LW5Sc29RSlpUX0NsYkhtZDROT2JBaDlHOUh6MzNfREJOX3oxek9ZM0xPRUZJdXFmOVVUYUpSbnBkZi1PR3VQOWdLTXIzLTFDUlpNWndnVzJVbGJEUWxCQWtqZFhVVHpSMEtuMzM4RnUwVjBtQU0tbTN5ZUxyZHZkT2hUeVcwWHJIZi1rZVU0LWZLa0NiSmJxaHl5VnZ6VzllZERtcUdVY1FIV0NBTXN0UnZ2MFk?oc=5",
-      "published": "Mon, 30 Nov 2026 02:00:48 GMT",
-      "source": "TechNews 科技新報",
-      "impact": 1
-    },
-    {
-      "title": "技嘉捲輝達GB300伺服器流中疑雲！急開記者會喊「我們也是受害者」 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOTVFPdlJNVXJhZ0tTMUV4dkhxSU9tRzdJNW44RFFKbmtPVGZTNzlHZ3ZHTm9PNUN0eVNZbm9sZWkxal9JalhNSHlwa3BHLTBUWThxcjhDOElMWXlRTTRobDFfcEY4b0hwRFBvNkRGMmVsZ1JzU1dhVFU2NEF5c1VRUWwtcmVpWWpwbzQ5eVFRcFRObllKSXdveUJFXzJPUDlMZjBQQ0RrVDZoWnRXNW5aM2J5R0taaXlpTUFBeDN4Tkk0WkxWRVluc1lQams2bGk5Nl9aMy15eXV4NGx6eVpwbndwNlpyaGk4QlJpVWF1TnRUUWI3VnFCTUJsSEFOMHl2ejd6UzI3Um9OdEVua18zVkVqU3BiR3M2M3huaGtfRHhZXzlDNXdJNjRmcVNDbWdYMk1NdEZKbGpHMWk1cjZqVWtwLVMySmVtWUpsZWowU3BKTk9mek93TTBZazNfNUFrR0ZTc0Z6dkdIZ0xHS2s2Y3hkXzJQSjU0VWpjRzVmb0Z0YXJ3V2RnWlZtcWM4T1Ni?oc=5",
-      "published": "Mon, 30 Nov 2026 04:33:20 GMT",
+      "title": "戴爾AI伺服器積壓訂單衝上1323億美元 美股期指齊揚 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPaFBnWnZwWU1lRlF1aDZhSW80dG9PSmZoc0VVSHU4TVh1NXpUZ1U4aHpUVjNtTENMQVkzUHlIWUw1QkhkRWhEdDk0OGVIQ2htT2lTei1vV3hMWmtJOFZjMG13WVZTMkxFTjVmUFQ3TmhzeEt6NjZCNXBpbTBWYXRHUnJqNFhlZXljUUJ6WnVBaHBrT21hQUxPYkxwUmVMajZUZUFYS0pxaHhxeWE2UkNKOVRCNEc2WFVtSWd2V2JjRXdxZVpiakZJQnJENXZmS2FhRzA1YmtjVWV6eG0wX2tZblBoOVlMSnV0SC1FSTRubmhiRGlWcGVHbkE1d2VEZjFpenV4OVQzWHM1V2hOTDg5UGFrOGEwd0pEcHBseWZQanZnOHpTcHBhd3NEcG14cF9kbmtrTDMxRjRyUUg5Szd3Y1cwczZDbFh1bmd3a3ZHRDRhS1A0?oc=5",
+      "published": "Sat, 28 Nov 2026 00:43:58 GMT",
       "source": "Yahoo股市",
       "impact": 0
     },
     {
-      "title": "戴爾營收翻倍、全年財測再上修，AI 伺服器營收年增 291% - 口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLcWdFOU5SSnNFX0RtR2QzSG9nTG5IN0IzczV0elROam5zYUpFZUdyb2xqV1p6YkVDLTZEVmtueW82aTlyclp4clRyYm14WC05TV9uMU52RlJjaDE5Y08taFpDM21NQQ?oc=5",
-      "published": "Wed, 25 Nov 2026 02:57:41 GMT",
-      "source": "口袋證券",
+      "title": "2027年全球AI伺服器出貨將達465萬台 Google TPU伺服器佔比將破4成 超越NVIDIA - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EQ2JmZnNYRlpWUi1WQVBTM2FrbUNwZWxjSzdZcVVTYkFTYl9sQ2RRdEZpYXp5UXV1WEdsQzRjRlRDblFqZFVNTkRUSDZFTDV4UDNYeXJIVkhYUEJubkRkdGhoeU1oZGY2dGU3dmNtbFJEZ2NlbWl5T04wSkQ?oc=5",
+      "published": "Tue, 01 Dec 2026 04:19:25 GMT",
+      "source": "DIGITIMES",
+      "impact": 0
+    },
+    {
+      "title": "2027進軍太空算力！輝達推SpaceX AI伺服器，馬斯克：地球非常渺小 - 加密城市CryptoCity",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvZkZBYkQ5akhPWUQtLW1heTZMNHhUR1ZrR2wzZmJSSHhJS01WN0FqRHFIOTByYThwR05RMk5HQkxiVGRrbmVfSmZDMDlsRE5PbnVTUzk2WUMxNzcxcWxmaFBaSzlBZzBxNTQ2a1FOOUk?oc=5",
+      "published": "Wed, 02 Dec 2026 05:54:25 GMT",
+      "source": "加密城市CryptoCity",
+      "impact": 0
+    },
+    {
+      "title": "台積電、AI伺服器廠赴美擴產！中信金(2891)搶先卡位鳳凰城、休士頓 爭取台商海外金融商機 - 優分析 UAnalyze",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SWUJQUWVfU0tQdWtYYlRFSDVkVEZ1SUJIamVVd2xSODNYMjQ3X0FoaFZkc0stOU16UHpJZ1NGUVdaSkdtdVVvX1lSM1RzRFFpandzQkRn?oc=5",
+      "published": "Tue, 01 Dec 2026 06:43:28 GMT",
+      "source": "優分析 UAnalyze",
+      "impact": 0
+    },
+    {
+      "title": "仁寶規劃推出 NVIDIA Vera RTX PRO 伺服器 - 聚財網",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HRU9IdmZsMGhoOTRHMzNWeDlJSVEzWWRJUUExWTBlOTFMNWRKNk9JTDZaZk9iLXFxNFdwdUtQSy1zR25wUHVqTGpEbTE?oc=5",
+      "published": "Wed, 02 Dec 2026 06:50:42 GMT",
+      "source": "聚財網",
+      "impact": 0
+    },
+    {
+      "title": "輝達聯手美科技巨頭推新架構 AI Agent 運算效能飆升 200 倍 - PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNelhfQWdYTlJyQVl3eVEyajFOX1FpRmhyMWhQUUxDbDQwNXR4dTMzcF9wdWJWNTlwUjJSVllBQzVsTkx3ZGlFRnVYWGxEcUNhNWR4UnNpWUwwMFdXanROTXZ5cE81ejl3bmRYek5YbjdVVGs4UVQ0ZmEzd1E1N2tjZEd4dXViYjBXdnM4cg?oc=5",
+      "published": "Wed, 02 Dec 2026 02:58:38 GMT",
+      "source": "PChome Online 新聞",
+      "impact": 0
+    },
+    {
+      "title": "高階AI伺服器 明年出貨估倍增 - 中時新聞網",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZYkhIWldsQWRlZmtfNURiNFQ1WGlvQW1lWkRrLW1rc2V5NzFLOGxaejVGRWUzM2lxSko4N0JXcWdza3VwOXhWOERqdml1VnFuVGEzZjEtSXRXZ3puQTA3QW8xbWlzc0xKRHdB?oc=5",
+      "published": "Tue, 01 Dec 2026 20:10:00 GMT",
+      "source": "中時新聞網",
+      "impact": 0
+    },
+    {
+      "title": "慧榮科技加入NVIDIA MGX AI工廠生態系，為新一代AI基礎設施提供高可靠度開機儲存 - iThome",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94TmEzSU80Ty1iRlNoSWpFRGZJUXdkUFBHLTdWaDUtRkFZUVVjU1NJUFpyNU1iajlheUhfRExhSGtyelVkRWt0d3R5Yw?oc=5",
+      "published": "Tue, 01 Dec 2026 07:31:08 GMT",
+      "source": "iThome",
       "impact": 0
     }
   ],
