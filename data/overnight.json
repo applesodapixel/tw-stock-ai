@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:04:25+08:00",
+  "updated_at": "2026-12-03T20:41:19+08:00",
   "bias": "中性",
   "confidence": 50,
   "score": 0.0,
@@ -25,6 +25,27 @@
   ],
   "headlines": [
     {
+      "title": "技鋼科技於 NVIDIA GTC DC 全球首發全新 NVIDIA Vera RTX PRO 伺服器 - iThome",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tU28xVEMwZ3RET3JpamlkZk9HUTZHRm5LRXN6aE1fcXBJU0tBVUozVE44OV9FTGVFUWwyQXBpRWt4ZkE5SkxoUmhiUQ?oc=5",
+      "published": "Thu, 03 Dec 2026 02:15:09 GMT",
+      "source": "iThome",
+      "impact": 0
+    },
+    {
+      "title": "輝達AI伺服器概念股回神！緯穎連2日重挫逾10%後反攻1600元 鴻海、廣達同步翻紅 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPU1hRLVVBRHplNjRGLUlJdFFfbm9zbGpBc1dkY05ibU9tc2NKemlHS3JtMmtET0ZsU3haN0NJQ1lkdGZQN2NaYVdLOTZjbkU0M2hjem1QZmZlRzIxeDk4c2FpelBnSHZYUDNqTDUwbE5jdG5uYjRaWldXeFM0a0JoZ1NGQlVpZndMeGM5Vi00T2hJN0Y4Qmw5Rld4Tk1XYTVOQWNpSFZZbVZmM1hudmFnTkd6UzVORy1sRGkwbFQ0QTRFV2J0LVlYU0V3QXAyQnU1TUF2Z3Q3OUF2SWNpcFNlLWpvcUNtSmVfNVY3VTVOSVVsSk1ja1VTYmx5LTBDU1BhNkd0dG1wQTh2Q1hmSTVtTjJ5eUhQWi1aXzdOVFFvd3pZVmV0azBYLUpFRkRzaGFwUVd2dXJ4elU5dEJyaVgwR1pzYURWczQxRTVXcXQ4VzVoZTd6a0JZWHBidkliM0p5REN1X09uRlNZZUZmM0FJM2ZWRTVzNndpMnJhU1E1TndPT1lVUFBmcWs3UGhJWFhQZEVqVFk2NWo3YndvZ24zTml4cjdTWXRBS1FPRElyc3VZY0dmTWVlanJlcU5hb1R6cUV4RjdOZGo?oc=5",
+      "published": "Thu, 03 Dec 2026 02:13:50 GMT",
+      "source": "Yahoo股市",
+      "impact": 0
+    },
+    {
+      "title": "美國對中出口管制擴大，輝達 AI 供應鏈現階段出貨全面踩煞車 - TechNews 科技新報",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1F6bzJrTmJ0UXRzMWx1WnlYYUZjclJRdnJZZTdMTVdvVTVra1dXbldqTHVBb2lSVi1LTzJxV19mTzdIdnJkQTAwVnRwbmJCSjB4SEp1OXRYWE10MEVuc3c2cy1jN0tvZDZSal9rekZ5dUVhd1U0dzZReWd3WGc5MnJCZldlNE8xaXBqVmJYWHd1ZnVRU3RpTDdNSVE?oc=5",
+      "published": "Thu, 03 Dec 2026 07:27:47 GMT",
+      "source": "TechNews 科技新報",
+      "impact": 0
+    },
+    {
       "title": "高階AI伺服器明年出貨估倍增台積晶圓代工市占率逾7成背後數據分析師這麼說- 日報 - 工商時報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yVktoV1pnQS02XzFJcmR5YVZZOGllMzk4OU1pTWt2UHQxRmhiQ253QUt3ZXBWNm1PWU9HQ0JmQnh6V1FQSXJmTkFWS0J6dkxkWFJxcGdkUTdpc1NJOF93?oc=5",
       "published": "Tue, 01 Dec 2026 19:00:00 GMT",
@@ -32,17 +53,10 @@
       "impact": 0
     },
     {
-      "title": "仁寶規劃推出 NVIDIA Vera RTX PRO 伺服器 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11aExkTS1IeG9WWmZ5TG9zWDBVU0o2Wk1faGxvNjhXMENaSVBkVThST3pRRDVndUlpQlVWT0lrSXBiNkhoREZPOVA5cVBQUHRl0gFWQVVfeXFMTk1zbHBpdEVzaWwwcDRmejA5dGVaZlgzMmpiWmQ1cUFTNW1jU3RGWlBwSWJpR2NaVnpTX3NKOXBCaUFnM1VnMTJvYkp1U3pVcHFUVmFlR2c?oc=5",
-      "published": "Wed, 02 Dec 2026 06:41:23 GMT",
-      "source": "UDN",
-      "impact": 0
-    },
-    {
-      "title": "Marvell 說專用 UALink 交換器沒市場了，Astera Labs（ALAB）會受影響嗎？ - 口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OVVR0WTdFcG40bThVVlM1TmI0dm1QbkE3cm9iQkVLVmt1Q3hES202U184eG1lTHcyX05obFVVMHdya3hSWHhTYi1HNEtiVko5SER4azlLSkdaczFmYmJockx1a2M2Zw?oc=5",
-      "published": "Wed, 02 Dec 2026 03:04:04 GMT",
-      "source": "口袋證券",
+      "title": "Nvidia協力廠資金壓力沉重 10大伺服器廠9家前3季自由現金流為負 - 世界新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qcHk0RXJfR3lucjhDTEZKZzFmWlhPUU1yc3NMM3VEcFl5OFd3Tjl0bzZXVkVubFI3c2M5Q0dNTzRJNnVFcFFiRl84OFVPNGVqdHNqczdNRnJvRTVkRnVZbjBCTG16UGfSAWdBVV95cUxNanB5NEVyX0d5bnI4Q0xGSmcxZlpYT1FNcnNzTDN1RHBZeThXd045dG82V1ZFbmxSN3NjOUNHTU80STZ1RXBRYkZfODhVTzRlanRzanM3TUZyb0U1ZEZ1WW4wQkxtelBn?oc=5",
+      "published": "Thu, 03 Dec 2026 06:00:00 GMT",
+      "source": "世界新聞網",
       "impact": 0
     },
     {
@@ -53,24 +67,24 @@
       "impact": 0
     },
     {
-      "title": "戴爾AI伺服器積壓訂單衝上1323億美元 美股期指齊揚 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPaFBnWnZwWU1lRlF1aDZhSW80dG9PSmZoc0VVSHU4TVh1NXpUZ1U4aHpUVjNtTENMQVkzUHlIWUw1QkhkRWhEdDk0OGVIQ2htT2lTei1vV3hMWmtJOFZjMG13WVZTMkxFTjVmUFQ3TmhzeEt6NjZCNXBpbTBWYXRHUnJqNFhlZXljUUJ6WnVBaHBrT21hQUxPYkxwUmVMajZUZUFYS0pxaHhxeWE2UkNKOVRCNEc2WFVtSWd2V2JjRXdxZVpiakZJQnJENXZmS2FhRzA1YmtjVWV6eG0wX2tZblBoOVlMSnV0SC1FSTRubmhiRGlWcGVHbkE1d2VEZjFpenV4OVQzWHM1V2hOTDg5UGFrOGEwd0pEcHBseWZQanZnOHpTcHBhd3NEcG14cF9kbmtrTDMxRjRyUUg5Szd3Y1cwczZDbFh1bmd3a3ZHRDRhS1A0?oc=5",
-      "published": "Sat, 28 Nov 2026 00:43:58 GMT",
-      "source": "Yahoo股市",
+      "title": "仁寶擬推出新一代企業伺服器，加速AI代理應用升級 - 台視全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQlZzLXY1YzJwbTBla1dycEZKUmhBcktuS0lHWUQxLURUR0NxQl9OdWtNeHluZWtuOUZ0NVFkdEN0MWg1eHhDaVFzdVZpZmkxUUZDYTNxcmwxdVV1c1pSUHRCSWNNZ3hhTVF6enRGdHhDWnhYYkxYemlDbGdWdU5WM01ORHVDOExkc09sTVNtNE5IdXFSbmpPMEhnZFAtUnpseGROU3dxWUZna0U?oc=5",
+      "published": "Wed, 02 Dec 2026 09:34:48 GMT",
+      "source": "台視全球資訊網",
       "impact": 0
     },
     {
-      "title": "2027年全球AI伺服器出貨將達465萬台 Google TPU伺服器佔比將破4成 超越NVIDIA - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EQ2JmZnNYRlpWUi1WQVBTM2FrbUNwZWxjSzdZcVVTYkFTYl9sQ2RRdEZpYXp5UXV1WEdsQzRjRlRDblFqZFVNTkRUSDZFTDV4UDNYeXJIVkhYUEJubkRkdGhoeU1oZGY2dGU3dmNtbFJEZ2NlbWl5T04wSkQ?oc=5",
-      "published": "Tue, 01 Dec 2026 04:19:25 GMT",
-      "source": "DIGITIMES",
+      "title": "與黃樂有關！輝達近400台AI伺服器「流入中國」 黃仁勳麻煩了 - ETtoday新聞雲",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GQTlkU21qWnNBbGNYbE9qOVc5dEg2VjgzWXc5V21LQWNQUmNmT0hHcWd4cEpLSkFYU0ZoUmYxMFJNaU9zOV80Tk1uUGppWU1INndHVWcxdy1WWnN5cHfSAUtBVV95cUxQTnBoNzZTOXkxVUFSTXdLYmZBOEtfMnhnVWJQTUtZWVN4V2NtTjh5bzRuTVRtYkkxX0dSZjU0M3gyVkpZSUVaeTBMY1U?oc=5",
+      "published": "Thu, 03 Dec 2026 06:27:00 GMT",
+      "source": "ETtoday新聞雲",
       "impact": 0
     },
     {
-      "title": "2027進軍太空算力！輝達推SpaceX AI伺服器，馬斯克：地球非常渺小 - 加密城市CryptoCity",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvZkZBYkQ5akhPWUQtLW1heTZMNHhUR1ZrR2wzZmJSSHhJS01WN0FqRHFIOTByYThwR05RMk5HQkxiVGRrbmVfSmZDMDlsRE5PbnVTUzk2WUMxNzcxcWxmaFBaSzlBZzBxNTQ2a1FOOUk?oc=5",
-      "published": "Wed, 02 Dec 2026 05:54:25 GMT",
-      "source": "加密城市CryptoCity",
+      "title": "NVIDIA 讓 AI 代理更快速且更安全！Vera RTX PRO 伺服器、OpenShell 與 Groq 3 LPX 齊發 - Zeek玩家誌",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12aWx5LUlNU2VNMzdHQWF4OXk2Z2FaLWhUdXpYVm1wS3ZqX2VYck9LTS1RQlRld2IzWm8xS1RuRGc1Vng0WmRwYmVhREpXM1cyM3c?oc=5",
+      "published": "Thu, 03 Dec 2026 10:06:52 GMT",
+      "source": "Zeek玩家誌",
       "impact": 0
     },
     {
@@ -81,31 +95,17 @@
       "impact": 0
     },
     {
-      "title": "仁寶規劃推出 NVIDIA Vera RTX PRO 伺服器 - 聚財網",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HRU9IdmZsMGhoOTRHMzNWeDlJSVEzWWRJUUExWTBlOTFMNWRKNk9JTDZaZk9iLXFxNFdwdUtQSy1zR25wUHVqTGpEbTE?oc=5",
-      "published": "Wed, 02 Dec 2026 06:50:42 GMT",
-      "source": "聚財網",
+      "title": "Agentic AI引爆新商機！法人看好台積電、鴻海、買進名單一次看| 財經 - Newtalk新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FU3B0ZC1XZjZqLW4tXzFSZGJVeklfREtDZmdXOUxzY3AzU3J0QUhLM1lIRy1DY2ZScGhERGU4ZjVtWmRWQ2JuaExPVVNoQUFJUXQyVVFVRUJtV1U?oc=5",
+      "published": "Thu, 03 Dec 2026 06:27:07 GMT",
+      "source": "Newtalk新聞",
       "impact": 0
     },
     {
-      "title": "輝達聯手美科技巨頭推新架構 AI Agent 運算效能飆升 200 倍 - PChome Online 新聞",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNelhfQWdYTlJyQVl3eVEyajFOX1FpRmhyMWhQUUxDbDQwNXR4dTMzcF9wdWJWNTlwUjJSVllBQzVsTkx3ZGlFRnVYWGxEcUNhNWR4UnNpWUwwMFdXanROTXZ5cE81ejl3bmRYek5YbjdVVGs4UVQ0ZmEzd1E1N2tjZEd4dXViYjBXdnM4cg?oc=5",
-      "published": "Wed, 02 Dec 2026 02:58:38 GMT",
-      "source": "PChome Online 新聞",
-      "impact": 0
-    },
-    {
-      "title": "高階AI伺服器 明年出貨估倍增 - 中時新聞網",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZYkhIWldsQWRlZmtfNURiNFQ1WGlvQW1lWkRrLW1rc2V5NzFLOGxaejVGRWUzM2lxSko4N0JXcWdza3VwOXhWOERqdml1VnFuVGEzZjEtSXRXZ3puQTA3QW8xbWlzc0xKRHdB?oc=5",
-      "published": "Tue, 01 Dec 2026 20:10:00 GMT",
-      "source": "中時新聞網",
-      "impact": 0
-    },
-    {
-      "title": "慧榮科技加入NVIDIA MGX AI工廠生態系，為新一代AI基礎設施提供高可靠度開機儲存 - iThome",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94TmEzSU80Ty1iRlNoSWpFRGZJUXdkUFBHLTdWaDUtRkFZUVVjU1NJUFpyNU1iajlheUhfRExhSGtyelVkRWt0d3R5Yw?oc=5",
-      "published": "Tue, 01 Dec 2026 07:31:08 GMT",
-      "source": "iThome",
+      "title": "野村上調AI伺服器展望 台積電CoWoS產能2027年估增八成 - BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qbEZTa2k2di1tbnVublYwVFR0TjhsRFNTZ1pJQkF4bWxxNnJkWEtrMjc4enJFSU1IZEppSWwzMHBkWTRJb2dxYUVGRzlSRWg4YzJLS2Rqcm54RW1kY3J2X2I3R3pzV29seTM0Vm42WHJ1WHI2T0dmZk1B?oc=5",
+      "published": "Fri, 27 Nov 2026 09:55:00 GMT",
+      "source": "BigGo 財經",
       "impact": 0
     }
   ],
