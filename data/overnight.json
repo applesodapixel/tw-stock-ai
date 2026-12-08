@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:52:21+08:00",
+  "updated_at": "2026-12-09T05:58:11+08:00",
   "bias": "中性",
   "confidence": 50,
   "score": 0.0,
@@ -25,27 +25,6 @@
   ],
   "headlines": [
     {
-      "title": "【全球】Nvidia 重審 AI 伺服器出貨，引發審查時程和資金鏈疑慮 | 財經Ｍ平方短評 - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQm1STVE4SWtnbGM3bFNrSW5hYmwxWWJKbDJlZXhMYmpqcFVQWGNvZ0hPQ25MakNKUEd5ekYxTzFxV1ZSMXZBWUF2M0t0VThwMmNmTDdR?oc=5",
-      "published": "Mon, 07 Dec 2026 13:38:22 GMT",
-      "source": "LINE TODAY",
-      "impact": 0
-    },
-    {
-      "title": "輝達AI伺服器爆暫停出貨！華碩、仁寶假日急發重訊回應了 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOSGZfY0t1S0pHSUttM2dNc1pnQkpsMG9fWkhITW9fQzAxNnl3bkgwTXRUV3lKcmRQSTdzazBwZHI4TlBmN3BzaE9Ra21RMU9remx0NVJVSWxNZ1ZSb0NTT0FxUTJFRXNkR3RaNkd0TWNVNHVsTno1UDlJUHVQNjQyUVIxS3ZJVVFfM3ctbVVKUTUwbnVsV3ZscmxXS29iUmtCc1ZIaDZsSW1vR1hUSzkxZk5nOVhvSGJha1ZWUjZCYjRfSS0zbmZKVkR3dGtQMm5sMm9LX1VaQkdjaEpHZU1JYV84RmprUWRaS2xqbEdpU1Z2NXAtbjQ2a1d0ckJTTGdMZHhUVlJsbUVqbEZRc2ZEZ1h6ZzNrS1ZVS21uWEtUWUd2N3hTcncwTVhGMEtxRDFaQlRMWXdjVVBNX3U5LWV1cXR2RFBoNVJCZmtfX3ZqZkhMaUZjclIwU1ZBaW94Tk9Ea29WdWZ1bUFRclBRc2t3Tmo4SFI?oc=5",
-      "published": "Sun, 06 Dec 2026 06:09:35 GMT",
-      "source": "Yahoo股市",
-      "impact": 0
-    },
-    {
-      "title": "【全球】Nvidia 重審 AI 伺服器出貨，引發審查時程和資金鏈疑慮 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zQWt6c0VfamtmQU9BNVIweThlajFDZEhBNk84eUZxMUVETHczWDExWm1PTm1xc3dhcUVXdE5kSk9mYlpKN0FqbzI3OUsxck9TalFrb3g4SlRKNXJUMG9YeXVtcGxzMjNUSVRhWg?oc=5",
-      "published": "Mon, 07 Dec 2026 10:31:13 GMT",
-      "source": "TradingView",
-      "impact": 0
-    },
-    {
       "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清 - TechNews 科技新報",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zV1dScmF1NEhiUkpfODQ5MGh0cXRlaVdBYXZ6MlFxUVlpdDhGY0lPcFNBTmVvdmhYNEJSY2VxV04zWWxiQW1xTkp2VGM4ZTR1NHZLQmVtVmFNY0s1SDU0cU5FVXZBc0VsMHFKT0ZBTjhfVWN1Zy1zV0xR?oc=5",
       "published": "Sun, 06 Dec 2026 13:51:24 GMT",
@@ -53,10 +32,45 @@
       "impact": 0
     },
     {
-      "title": "輝達加強台灣AI伺服器出口審查！外媒曝仁寶、華碩遭要求暫停出貨 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lN0szT0lJRmNhT0pIenRvbC15MlJQb3gyUzhWNGtsS3ZhcEM3Z01KajZhc0JJbEpvM2RoUW5lNm9wNGpCSFZFcUNwdnlNdUE?oc=5",
-      "published": "Sat, 05 Dec 2026 04:42:39 GMT",
-      "source": "鉅亨網",
+      "title": "快訊／發重訊駁斥輝達AI伺服器暫停出貨 ！華碩、仁寶疾呼：營運正常 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxORDV5RnNxX0J2SkhkdlRfb3dGcE9CeFVlaVNscUMtN1F1WTRoYTdCRm5ES25TUnNCMDMtX2NZOFdvZnRobDUwYWE3OGhkZXhpSzJHN0s4LVE5LXpPM0FOTGhTbnM4cEtMeGQzRWdtRkZQaGNNVV9wMGM2Rk12ckdqWDlqR3lOQUI2SHZIamg5X01oLTg1N3o2dUoxT0RoSmZQZkg5Z0FwNDBBdXZYX0xWanZDdzJScWxXT3ZMcTJXNEFtZllnNmNvZW8zUzVSSlZUUll1LV9RM3pSYW82cFFpbmY0bE5WQU1YMGZhOXFXQmExTHRDcmNqa2o5UVlXY0FrRkZUSTRvWGVUU2YxcXo3a0p4UlNYM2VUODZHV2pKRFAtMWZqQWZISUs0c0FPT3A3SkdjMWdSSTFGSjhhUG5pa25IT2lBVkxpS0JvSFJpc1dUc0lXOW5iQ0JWRlFFd1liOW0wc3ZCcnNsUnhOczFjMUZWbjRwNkJHNG5QWnZNNk1YYjNYajdGUTFOWVJCWV9sSW9PZlBNQV9OcWs?oc=5",
+      "published": "Sun, 06 Dec 2026 06:21:21 GMT",
+      "source": "Yahoo股市",
+      "impact": 0
+    },
+    {
+      "title": "AI 伺服器明年營收翻倍？野村看好 17 家台廠受惠，「這 5 家」重申買進 - 鏈新聞 ABMedia",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZaEQ5a2hrMnlWb2lsODBvWjZWMG5hMWFkTmhiZXVLdFhDR0xHaDNtQUg5T1VnZ1M5cWVqdFJwdVA1WjFucGhYWUIzclktajUxNW44?oc=5",
+      "published": "Tue, 08 Dec 2026 05:35:24 GMT",
+      "source": "鏈新聞 ABMedia",
+      "impact": 0
+    },
+    {
+      "title": "【全球】Nvidia 重審 AI 伺服器出貨，引發審查時程和資金鏈疑慮 | 財經Ｍ平方短評 - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQm1STVE4SWtnbGM3bFNrSW5hYmwxWWJKbDJlZXhMYmpqcFVQWGNvZ0hPQ25MakNKUEd5ekYxTzFxV1ZSMXZBWUF2M0t0VThwMmNmTDdR?oc=5",
+      "published": "Mon, 07 Dec 2026 13:38:22 GMT",
+      "source": "LINE TODAY",
+      "impact": 0
+    },
+    {
+      "title": "AI超級風暴：華府圍剿Nvidia、微軟喊管制 總統財富與晶片戰一線相連 - 美股放大鏡",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVZILTM3a3dMcHd3RXZrckt1UmJlVTNXSnl6YUtRLUVtNnVKSTUxYmJmaFNZRWltXzBQNnk3dHkyUHBWNFI1bDV4QW1kblhobGVyV3kwYUpkSEh2N1d4RUF3UUNHcHF1cFVjUVFSZDBKV0RlMjVsbXNJQzh6a19zNGV5ZlRyUl85cS04c3lueEpIYzI1?oc=5",
+      "published": "Tue, 08 Dec 2026 14:00:51 GMT",
+      "source": "美股放大鏡",
+      "impact": 0
+    },
+    {
+      "title": "台廠配合輝達暫停出貨？ 龔明鑫：沒接到訊息 這只是推論 - Rti 中央廣播電臺",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wVmg3WWNuNlZBUUtVX1k3b2Q5WElqcjExclVIZmFDRU9xZndoaEg0akxQMEE4dV9YY0RIbHFFaUZiZ3I2bEVlQlhTSi1LeEhaWU8xMzJ5NW0?oc=5",
+      "published": "Tue, 08 Dec 2026 10:29:29 GMT",
+      "source": "Rti 中央廣播電臺",
+      "impact": 0
+    },
+    {
+      "title": "《台股瞭望台》台積ADR跌破341 美股科技股續弱等5則 - 台視全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcG1tYnFLb0w0ek00NkJFTXg0NXVxUzZ6VDNSOFlGYVUyaWFWNmgwQVdTY2Nsa0NlVFpCWFpFYzNCdEpRdWhVOEVkWWs0SjZDZmlfT2hNQkl1YWhFeDBZS1VwQkwycWpuTVlIU3hYcjNxV1VQSmg5R3VveDVoTlJQVzloVmVlRGhTaGRoaXFLYTNSdw?oc=5",
+      "published": "Tue, 08 Dec 2026 02:07:53 GMT",
+      "source": "台視全球資訊網",
       "impact": 0
     },
     {
@@ -67,45 +81,31 @@
       "impact": 0
     },
     {
-      "title": "輝達遲交10-Q季報、重評在台受管制出貨，仁寶與華碩駁斥停貨傳聞｜美股觀察｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPbVhIbkF3MnlaR0lRdFFhbjFGMUxOdFhrM0ptcFAzbmFoQjc2WXlxaGYwaGw1cGtLWmQ0ZU9JcHkyNnJ2M2ZpVk00c1otbHJDWHVyOEk0dEZWWGN4RjliZk1ldE9ZT0tnV3hRUWxid3JWYkthaGdUZnlrNFBReHd4N2ItSW0yWGhYYjVIM19aNUpva2FrRENjR2VMUGtJSGtobERPQnIxNWxSazNucVZhM2NnNTVZVE8wYUZWRllTWGZoUFp2Njg0b0NQZmY2d3NzV1RkeHBqdU93aGE1cTdhOWM3NkFHMURFSy1WdmxVSGMzZThKck8ycWxSY2dZMk1sT3ctaDVMcW1xaGpHYXNNZzNLb203RVNiOE52bk02OHVnQzZFcTNNUTFwSnNRWm80SXVzQ1FLTzMtWWZqamhWeXlTdTUwRS03T29RTTNPaGR4YUdjZEpvU2xGLWwzRTl4dEZlOUJHUUEtOEpCZjBvOGpxdmwxbUZqZDdiSngzZ0ttdjVjWllQWWVZaFBWN2NZZ2tMaml0Y3JsVThDV25wekxQYW04SURRQS1Od18yWnpiWkE4UHBkNmpjVGtSLV81b1F3QU43VFVIMzdVZUktNnVRbEMyelFvUkIzTC1iQlZaamNvdnVWZHNtYm1KQQ?oc=5",
-      "published": "Mon, 07 Dec 2026 00:35:22 GMT",
-      "source": "永豐金證券",
+      "title": "群聯揪生態系夥伴秀AI落地實力 吸引輝達李文如現身站台 - 鏡週刊Mirror Media",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DelhOMDRKeHBjZFN5ZVF3OV9VSjFXbmliY1UyU1hobzVxU0RadG1ZeTJzbGtYODRBbldRdVN6QjFOeU9PcmZYZTRoc2xuSzNRVjNqMUR4WWYwRXJpWldZUHlyZ05Qdw?oc=5",
+      "published": "Tue, 08 Dec 2026 10:26:00 GMT",
+      "source": "鏡週刊Mirror Media",
       "impact": 0
     },
     {
-      "title": "NVIDIA 台灣員工涉走私 74 台 B300 AI 伺服器至中國 8 人被起訴 - GameApps.hk",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2NPVkpQYWZSQmNUdFNKREtCcjZkYzVYLWhKOU9UVFpVVE4zY3NOcVNpVHlPbG03WktTUUN1Y1JFNTBCdHJBVmNTZEp0QzFhQTVlYnNScHREWE1SM0FZMEpydmRJcTFRbUd5Vjl4VDY5RFljSW45ZWVtODhBdHhqMlV1WEQyS1U?oc=5",
-      "published": "Mon, 07 Dec 2026 23:02:41 GMT",
-      "source": "GameApps.hk",
-      "impact": 0
-    },
-    {
-      "title": "美股回檔記憶體雙雄重挫逾四成 AI伺服器缺貨潮估延燒至2027年 - 商傳媒",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOYmZWdEdjYUQtdEhxNmRBZjVTNk5EVWZ0VkV3Q1lIMndjMnF4Q2VBTGpCcUNrYmg4QnlrcjJ0cDRtX2dQMXBMTWZxSGV6OE5IcDNvZm9Yejl3QjBMU2dFanpwc1JJdXlRTTNmcmtqbHFuYXdkdzd4cjlCWEhHZWNRS3BVdTFlRktKZ0xmemFtRldKWGkwVlV6NHZWeFVaaHlGdC1hMjFOZ3NDXzNIeEgyZGxDRHhTMGM3MnY0X09iSVgxYmx5UDVEQ0xhY1NiTEEwWE5OaW9lNWhXbHMtZE83TlMwVlVMazk0ajJCZXcyYlZUMkcyRTloOElsa2taN1FQcERFLURmSDFoYy1qZ19qdFJhZjdGLURQQkpRekJiRTEzVno3a2hwb1ItaWxSZ012cjVkUmpfQVhtMC1OSTZNWHh4MWYxVERqQXNrdmlJRVEtWHZuTGhpbzJ6dExqNGZreGstWnd2TlpMay1VX19scU1ON25ET3VWOWJiTnlGY1Z6dThNenNlRDJqZWVTeVM2UFJyQ1RHVQ?oc=5",
-      "published": "Mon, 07 Dec 2026 03:48:39 GMT",
-      "source": "商傳媒",
-      "impact": 0
-    },
-    {
-      "title": "輝達AI伺服器暫停出貨? 仁寶、華碩重訊澄清「營運正常」 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYXpIU19za0xnWHRKd3A0LWN6QmJ3bGg2eTllaUxQcDJoZTExLVZGWDV5clpidHZQdlZpMGMxLXkxTUhUaGF1aFdfdnRmUjA3R0RWTThjSDJTazBFcFBn0gFkQVVfeXFMTndPcndSbzVRc3dueFNESXNwMWQ4dkJsQ0Iwd2U1RFBwVVN2MkU5eFdjSHNKanVIcDc0Smo5amVZUFROa0loMWJlclRPVWFMdElSVGFyZWQ1VXJra2pjLUM3TFJjdQ?oc=5",
-      "published": "Sun, 06 Dec 2026 05:53:13 GMT",
+      "title": "台積電在內！五大巨頭明年砸1.2兆美元投資前 外媒喊「這2檔」最值得買 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FajVVRTFsWVVNR21RTHM4dGJzSW9HS3RCVVhFLW9TZEVZRkFBMFpWTWtFMjNOOEljM0xkLXZyQTVwTHdNNWpkOU5Tc1RhMHRGZGROR0NhZnZGclhjRVFF0gFkQVVfeXFMTTBzQndVRlhiS1FGWmt4anJtNEZlTVd1RFNaR0E3MzFJR0pyT0dxZlN3LVdZUGdYcnVFSWUzQUNMN2laRWlhcFFyUkNmcm9kdzM2VWpmYlpQSzBoT3hjakpVWUNFUg?oc=5",
+      "published": "Tue, 08 Dec 2026 10:36:12 GMT",
       "source": "自由財經",
       "impact": 0
     },
     {
-      "title": "【即時新聞】台積電受美AI管制變數衝擊，盤中股價急跌95元跌破關鍵防線！ - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUdublVXU3pLRFpnYkp1cGl2a2U1b1NObUo2ZzAyeTlZRWZvV25HMWp5bmNCekJmcE9MRUx5N2psc1hWUVNGamFTRHR4OXpPVGFlOEhvck9GcUxIZTR5dk0yU0d0NGRmckYxVGF4TkdGa19PNEdLN0twVjJYNTlFTzlyNERZS05rTktuSllEV0Y?oc=5",
-      "published": "Mon, 07 Dec 2026 06:57:14 GMT",
-      "source": "CMoney投資網誌",
+      "title": "企業級 SSD 營收季增近五成，第四季為何可能降速？ - 口袋證券",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QcmpxME10STQzRG5nSHZrOVJ3aXdKZ0hzZ3EzY19OYTFJSjBmQWFyOGNDejJIOVplbEVvTHJzLXlhV1RvYmtaQXc1SmQ5bGJSMUYxeUxiM2tyb0RlWm9JMmZPbUowZw?oc=5",
+      "published": "Tue, 08 Dec 2026 03:20:55 GMT",
+      "source": "口袋證券",
       "impact": 0
     },
     {
-      "title": "美股回檔記憶體雙雄重挫逾四成 AI伺服器缺貨潮估延燒至2027年 - 理財周刊",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11SzR1Y0RZWUhxQmpGNVJKNTRYYVVVVUxLX0xNUDFGY3h2Nl9yTENPZ3lLU2FrUTkxckszb2J2c09jaFUxdWQwS2NjWVVMLVJQQ1hnSGR0Q0ktSWgtdHdoQVhENmpxOU1lUGJjVi1ESEk?oc=5",
-      "published": "Mon, 07 Dec 2026 04:22:24 GMT",
-      "source": "理財周刊",
+      "title": "瑞薩加購氮化鎵設備搶攻AI伺服器供電 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmYy1CbloweWoxWmxobDhVYUwwZ0xtaWUycDZUYTg0dVl5SzdaTk5QQjlKMkhJM3ZLa1IybUc3RkZvUnlxZXd1VE5HSGJ6eFU?oc=5",
+      "published": "Tue, 08 Dec 2026 14:30:16 GMT",
+      "source": "鉅亨網",
       "impact": 0
     }
   ],
