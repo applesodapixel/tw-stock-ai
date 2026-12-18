@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T00:41:57+08:00",
-  "bias": "偏多",
-  "confidence": 56,
-  "score": 1.05,
+  "updated_at": "2026-12-19T00:21:43+08:00",
+  "bias": "中性",
+  "confidence": 52,
+  "score": 0.35,
   "markets": [
     {
       "label": "S&P 500",
@@ -25,6 +25,34 @@
   ],
   "headlines": [
     {
+      "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人 - TechNews 科技新報",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0E1dDNVMDhOclFMS01qanJ0TVBBT3kxM2UzVnhtMWQ2N3VhdVhHd2g4clZRR1FqUWFRYTJVQnJaTi1DcWs0cjl0TmRCWFowbkNjNm5nbTlVUS14eFpNdDBlMzNhd2ZOOXdkRjFUeS1WTmxBYWlET2sydHJaWFhkcGtaNWpEcGRWeUJHY1NFRXZxZXhpbk1NcUNLeFFPTWVNNG16OEh5XzdmSkE?oc=5",
+      "published": "Fri, 18 Dec 2026 06:10:39 GMT",
+      "source": "TechNews 科技新報",
+      "impact": 0
+    },
+    {
+      "title": "美國嚴打輝達AI晶片走私中國！2年抓到6起走私案全曝光 - 自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vaDV0NVZFVVpCajMtRUx4Y05Lc0FrSGU1ZHJ6OFYtWXNaQmVPd1g5Z2ZKcWdYbVFDbHYwQVFUTnJrTEM4cWEwUzhYMTZ2MWY4WHNjMW1CR2Y?oc=5",
+      "published": "Fri, 18 Dec 2026 07:54:51 GMT",
+      "source": "自由時報",
+      "impact": 0
+    },
+    {
+      "title": "台積電ADR溢價13% 輝達漲近12% - 短新聞SHOTNEWS",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMeFRFNTRPcTZpaG9tNmQ5N2R0Y1E5SFZZRFV6RzNqQmpaMkhabl92cUFCRHUxM0sxMXhqVHpsTHBla1VHeFZMMkdNcGxRdndUMXVYWg?oc=5",
+      "published": "Thu, 17 Dec 2026 23:30:00 GMT",
+      "source": "短新聞SHOTNEWS",
+      "impact": 0
+    },
+    {
+      "title": "傳擬採分潤模式保留海外伺服器產權 輝達週四收盤狂飆近12% - 商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOLXJnWmZiUEdMcEJ2anVRUjFERGhPdEdqLWlvMDRuSFdrc1ZaZlc5Q3pQeDVfREh2N20tUmNXcjkybXRvWklPNnc2U3pqVzdlMklORXd2aC1GODhqbVBzZWJ1dWt2RGtOQWt2aV9maEROa1lHX01NaTVnTnU5bkxaV20wVW5ZNjl1VGkyZ0RpSGNLd1FmRFpRTC14WkF1Z3k5dlQ0ZmxXVW1hcW1kZV8wcW96QzRGWGQwV0RmUnh5bWxOVFZsX2t3X2xiR0RzbFZSX09oeEViT0kweU5fT3B0MDJWd3o0cldJbFJiM1NWOTBVWThyY01iazdqeHlDbndmWmlJWG5NWW9FS0RTdVFLbkZkNU53VmNhQVUyRklfUTBsQmxKRmJiTVBpYWZOOXNKaWZaMzYweHgtR1gyd2dYX0FqaHdSOWhfeVczdl8xUEEwSE9nMEhzYXctdTZPaUFoU2ZoazNLYUNPTm5yczV6VUZUeER2UmZKQk9vS2R2NFcySGdYMHZ2YnJkNWpJWnJwQ2M3RGxn?oc=5",
+      "published": "Thu, 17 Dec 2026 23:32:50 GMT",
+      "source": "商傳媒 - SUN MEDIA",
+      "impact": 0
+    },
+    {
       "title": "HPE攜手NVIDIA推進代理型AI，協助企業掌控AI代理、資料與Token成本 - CIO Taiwan",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBtMmhueFI0LU41MnVEUmVVSkdLZDFSTGdud0lBZzNzbmxhaHZCVlZmUU8wemRyQmVvS2gyeERianQxd3df?oc=5",
       "published": "Thu, 17 Dec 2026 05:48:44 GMT",
@@ -32,10 +60,10 @@
       "impact": 0
     },
     {
-      "title": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案 - TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pLU1NRzN1UmRtUGlJRDhpVHJGRWdxLVZtMW5rVnoxMVpkNHU5UnNiS0tUSi1BOWZBSjBDX1lLMExZWG4tRmFETFlOVjUwano3amZXeWtvSUFQZ1dXWk9r?oc=5",
-      "published": "Thu, 17 Dec 2026 10:27:53 GMT",
-      "source": "TechNews 科技新報",
+      "title": "中國AI業者笑稱「利潤堪比販毒」！輝達B300伺服器黑市喊到320萬美元 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hSDVXSFdQbU95eTdQbFNZdDZVeDh4dGRSR2k0bnlRcFFuMXRBeXljYmkyVkw1SmpSaWJfWGZpeXFmOHVxQVVRNGxtNzBScWs?oc=5",
+      "published": "Wed, 16 Dec 2026 23:02:44 GMT",
+      "source": "鉅亨網",
       "impact": 0
     },
     {
@@ -46,32 +74,11 @@
       "impact": 1
     },
     {
-      "title": "華興低溫照明業績年增66%衝主力 明年導入Flip Chip LED技術切入AI伺服器供應鏈 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvd2JFblhyTU1LTkdRVHE4X2tnTVZTR0VjZjdVdm1CbUNZV1VJSTltdVF6UFoxalpQZDRJRU1TRFRKRzFDT2pjTGg3ZjJUR2M?oc=5",
-      "published": "Thu, 17 Dec 2026 09:07:51 GMT",
-      "source": "鉅亨網",
+      "title": "廣達(2382)向伺服器領域轉型，擁抱Nvidia與CSP大廠訂單！ - CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aYi1DOUJRSlpXelp4WFM5djRYTk1tOWUzcEU0QTV6Rk9WR1FCNkpvNEtkb0RpODdYRlBMdHRjSnBLZDNpZkpYZXY3TUk4UlFJRE9zWnhjZE9GNUVoR00zRFMwU2tLUEU?oc=5",
+      "published": "Thu, 17 Dec 2026 10:17:21 GMT",
+      "source": "CMoney",
       "impact": 0
-    },
-    {
-      "title": "外資賣96億！台積電漲70元、南亞及華邦電漲停 台股大漲1400點收復38K - 知新聞",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HNk10MnBLbEx4d0k2dDl3dnl4cmh6T19YWmZyckozYURCVVJNQy1kYmZhZXpoX0FRN1RoaFJnN2hKZk5RZGJqWVF3WEJWU0ZLUmQ4am1oS21PYzlYWnpVTmVJekNqR0NvU1RER2ZfSQ?oc=5",
-      "published": "Thu, 17 Dec 2026 01:10:00 GMT",
-      "source": "知新聞",
-      "impact": 1
-    },
-    {
-      "title": "Supermicro 率先推出專為AI 數據中心設計的20 PB 超大容量Petascale 全快閃儲存伺服器- 國際新聞 - PChome Online 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSy1fS3RrV2lWcFhRdFlDZU5jNHY1WS05R25PbzlITTdWc2ZSb2pzY0M1alc2RG5DTkdKaWdUc05fNzA1cG5SNXY5cVQ0OGlMZTdLLVFpMEFfYUI1Q2Rmb1g0YmpWbTYtdU1CU1ppNmFVSTVFQ1BtUVFuNlh4bU9hd3JjMTVYSC1jY3M0?oc=5",
-      "published": "Thu, 17 Dec 2026 14:00:00 GMT",
-      "source": "PChome Online 新聞",
-      "impact": 0
-    },
-    {
-      "title": "【即時新聞】AI伺服器需求強勁！萊迪思(LSCC)獲美銀升評，股價飆漲10%創52週新高-川爺講美股 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2FTdGhjcGl6SHVfZnpiT1Vxb08yM2pwWHVsX0FqUnlTaE80dTNrcF9TSDdJLUM5alJ2bXE2Mk93aVpJUEVZeXVGMnlFY1FMUU5ONzRzbElHaFR5aXZTY2oxV3hQa3FEaktjb21mb3JGQjJicHZYaHVCZ0g4czBKaWVnOA?oc=5",
-      "published": "Wed, 16 Dec 2026 20:59:42 GMT",
-      "source": "CMoney投資網誌",
-      "impact": 1
     },
     {
       "title": "前MIC總監陳子昂：AI伺服器2028年成長恐驟降至12%、2029年僅剩2% - 太報 TaiSounds",
@@ -81,32 +88,25 @@
       "impact": 0
     },
     {
-      "title": "台股強彈逾千點！法人點名緯創、台積電、華城買進理由曝光 - Newtalk新聞",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FTThEOVpQQUkxUU9JYXp3NDJoYUdrd0xsdnV6OXVIanNQejNpREc5emJINGhYVXdwSWtzckgwNlZzUmQxU2thUGxtcWY1dy16ak0tS3dZeUUwX3M?oc=5",
-      "published": "Thu, 17 Dec 2026 02:54:51 GMT",
-      "source": "Newtalk新聞",
+      "title": "AI伺服器40億美元交易浮出檯面，出口管制會擴到高價設備嗎？-柏宇 KD 獲利模式 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQjgyaHZmRFlrQWZKN1VnLVdiU2ZKMVJfQ25tNzFGSm9uYjRVajdabjJlLWplWU5ucVBseWZOU1BPLXhaUW1MTGZaVnhjS2luTjBVdmdzckt3REtwRlpid3dpVDdvT1NWckwwTTNwdk95UGg5TTRuamN2WkE5VnZSTg?oc=5",
+      "published": "Wed, 16 Dec 2026 10:46:56 GMT",
+      "source": "CMoney投資網誌",
       "impact": 0
     },
     {
-      "title": "輝達台灣員工涉走私74台AI伺服器至中國，美台展開聯合調查 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vdWRiSnBYRTJKLUs4cEVib3d6Vm5IZWpDNUhGVnlkQkFZZWJnQm9JbEs0M0Z4aTl1YkpVYm5Gbm9OSUZ2Rmw3OS1JeGRya3hSYVdFRmxnemRBNmpvOEJRSUo4cnBNa3ZUM0JzLVBpX2dIMnQ0U0kweDVB?oc=5",
-      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
-      "source": "BigGo 財經",
+      "title": "NVIDIA 擬大幅調整AI 運算商業模式，計劃保留伺服器所有權並採營收分潤，承諾維持Hugging Face 開放性 - www.tmgm.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZy11RXU3cHdfcTkzWEhXSFdMUDF1TklTTlROUzJsRXRKSlZrLTYtZnNfbDRxeVBSV3duSGhkRnhMcG03RUFuNFNHTWF0eFk0eExTYU1nd0R5VnM4c2k1akZFdXQ1ZTVNLUdnTVB2a0lWSENRWU5Jc3NQdzdpOFUxdUxRV2o5TGM?oc=5",
+      "published": "Fri, 18 Dec 2026 04:32:12 GMT",
+      "source": "www.tmgm.com",
       "impact": 0
     },
     {
-      "title": "輝達出口管制再升級！嚴查台灣AI伺服器供應鏈「2大廠」傳暫停出貨 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPXzM2SXBTOEl1WjNVaHk5dTNYMF85MHNmWURkUFVKNG01WmNEYjRXanpiNXhGelFMMkVUZnluaVBXd25ENVZTWEYwSTRtVWN2YTkxR3NGSDZwVnJJOXpRcW1pbkRRLUx6b3QxNVdGNC1wZnEtdkZXS1NNMVVhMFJia0ZBX1Y4SGFfRkZLNVBRSnNFMmJNNWZyb1RvT1BkdEhlcVZ4Y3lrUzQwVmVYNGVoVmw2UC01LS1yckxDVXhDMnZDT3JxVDhiMmpxYTJ1ZnRmUGRsZFBEZExfZ19QdmF3TEIzVGlYb2VhRkZ3OTdTczZMUEpLa2liN0l1Q1drcWxLNDZhc3RpTVlsNHJsVVZUUWVsSGdjV2lnWFBfNjhhaUdHcnRYMFJEdl9WeHV2THVmUFlFeFFSVnFmQmtxMU1TUnRWalJCcmlESkNUZGIxdlF5dy15aFkzMmZVTlh3TmI1OXNuLVRnbkFUcUFQRTR4MDVvMXR6X252am9DMllES1VRZzg1T3AtZFFodUt4Vk1wSU11V3lwU0c2Skk?oc=5",
-      "published": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "Yahoo股市",
-      "impact": 0
-    },
-    {
-      "title": "輝達AI伺服器SpaceXAI躍大買家- 日報 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vVXo2UWphSnJCM2hKcnhWMzhEeTFlSDVoTTNBb01mTDR0R3JLZjM0TW1fU3IwTVhJOHVkX3RERkZTNFljVDhJSlVEcUVnOG1UNWpub3MxSjYwVlE3dUg4?oc=5",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "工商時報",
-      "impact": 0
+      "title": "外資賣96億！台積電漲70元、南亞及華邦電漲停 台股大漲1400點收復38K - 知新聞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HNk10MnBLbEx4d0k2dDl3dnl4cmh6T19YWmZyckozYURCVVJNQy1kYmZhZXpoX0FRN1RoaFJnN2hKZk5RZGJqWVF3WEJWU0ZLUmQ4am1oS21PYzlYWnpVTmVJekNqR0NvU1RER2ZfSQ?oc=5",
+      "published": "Thu, 17 Dec 2026 01:10:00 GMT",
+      "source": "知新聞",
+      "impact": 1
     }
   ],
   "note": "這是盤後正式預測之外的夜間即時修正，只使用公開美股行情與最新新聞；不會覆寫已事前登記的正式預測。"
