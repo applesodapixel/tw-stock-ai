@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T01:35:49+08:00",
+  "updated_at": "2026-12-24T01:25:48+08:00",
   "bias": "中性",
-  "confidence": 50,
-  "score": 0.0,
+  "confidence": 52,
+  "score": -0.35,
   "markets": [
     {
       "label": "S&P 500",
@@ -25,10 +25,10 @@
   ],
   "headlines": [
     {
-      "title": "HPE攜手NVIDIA推進代理型AI，協助企業掌控AI代理、資料與Token成本 - iThome",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9maEJaRFk3ZFJlN0gyZ0trTWprSGlzb2stTGR6M0I4M0Uyd0NyRmphYVZ5d0hDZ1E3MjZkR3AwVlFXOHdiREVEbnFacw?oc=5",
-      "published": "Tue, 22 Dec 2026 16:18:43 GMT",
-      "source": "iThome",
+      "title": "南俊國際（6584）AI伺服器導軌占比攀升至七成 越南廠成本優勢支撐42%毛利率 - 台灣好新聞",
+      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPX3gtenJjRlJFTFIxV2I5TVR1TU9GT0NWV0R3WE9UZWU0VjNmNVdBcHV0cjFDX1djVU1TQjBRc294Mm5rVjZ2RFBkUURBdGV2UUZYSXZOQnNRek54WlpWNGZOdnlZU043QlZra0RQQVlodkdxWjZJU3VDYVF4dFFicGlKX1hlRDh5LWNEcENOZGhKQnNBbi1qMjBFTDNUcjRwQmZIaTlSMjlaN1ZQX3R1SzVfWElPc21pY3NEY1hYa0E0UWh6T00zeEhfV3RFb0NMZzZGQ0w2d1VBdXJfaU1PTEZ6VWxoaUlaVWpBSFFESXR4bjRtN3ZoMWkwV29IZVd3bEV2ZW9jd3F5dmxJLTgyY1pOYzVibkU5SDdkY1B6b1I2WTM0WEVtVy1FazV2VW1IRzVIaVlhelNMRHZRcVVUaVAzaGtNX1FpZWJURGJXYzE5UEo1TlZtemxfemVWTDBVd2hFeURmckhLUW9hdE0yRTJTckxZRnpaVmt2cnY4QmZqWnJPRVB3T2xEYl9fb2JERGtmcHczeDZmSXdobHg2a1RqZGE0VUcxM0xHQ2FWUjlhVVJuX1dXUmRXY2ZXYksxQ09QZmtWeFU?oc=5",
+      "published": "Wed, 23 Dec 2026 06:00:35 GMT",
+      "source": "台灣好新聞",
       "impact": 0
     },
     {
@@ -39,20 +39,6 @@
       "impact": 0
     },
     {
-      "title": "廣達AI新掌門人揭密 宏達電主管變身輝達AI超級電腦推手 - 民報",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBZmg3dmpROEFVWWJCbXhkS3lFOHRaT3JIeGhJWDN6WURDVzRsZUZRT1ZHaVNzTzBabVlrUW9DSnhfcFV0anFJS1E1ejNrZW0ybTZoaVhVOE1WdXcydEF5Z1l6Zlc?oc=5",
-      "published": "Tue, 22 Dec 2026 07:13:51 GMT",
-      "source": "民報",
-      "impact": 0
-    },
-    {
-      "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeU9RYmFIa1cwRkFKTE0yT3Jua0Q3eEpub0dCWDB2ekNKZjlCamtlclpVcWotay1xZFBhd2hPYmNLRmxadEt1bkx5TU5XeWdhZVRNYVJDbnQxN2FmenJ5aXZPY2YtVUIzR1dJbFlOWjVndnJraEFPdkFVZEcyV2c1bERGU2cxNjdBMTVGb2xMQVc?oc=5",
-      "published": "Tue, 22 Dec 2026 08:32:16 GMT",
-      "source": "CMoney投資網誌",
-      "impact": 0
-    },
-    {
       "title": "Supermicro 推出支援 VAST AI OS 的 1U 全快閃 DBox，為大規模 AI 與企業工作負載提供近 3PB 高效能儲存容量 - Supermicro",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWFEODFXVWY2WVdCOTZGT1lmeld2RTFuMEdPOW14OEltaW9oY0U2cVBISE9xUTlWSWhwZlVZRXBRUWs0cTRFTC11QWhzS0JycWNtR3lzU3ZyWFp6eW5ROVF6Mi1kVWhVamVySUc5N1NQTkVfb2VjazhGWk9TRnlURUt5VjdtX3pYclhhdDNacWR1SXduRVdLZ2NkeFZFUWZNN3Z3UmoyS3lJeXI3dV9zRzVCYlBmQkNIV2wySXV5TkQxRVZ6MTNUdmpVNXE?oc=5",
       "published": "Sat, 19 Dec 2026 11:32:08 GMT",
@@ -60,17 +46,31 @@
       "impact": 0
     },
     {
-      "title": "美國會通過晶片管制法案專家憂削弱美系AI晶片需求| 中央廣播電臺 - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0UjdUd0RGb2VlNVg4MjdTVUV4bllmVXVhc3ZFdjdPTlpCRGlYYWhZd3lwNC1oSElOeGwwQXoxT3VQTlBaN1RDWWo3RzNiM0tBbk1reXF2TlVqdTZ1WC03QURfeHlQZW5hQVQ1R2U1RGtWSGVO?oc=5",
-      "published": "Tue, 22 Dec 2026 04:07:15 GMT",
-      "source": "LINE TODAY",
+      "title": "HPE攜手NVIDIA推進代理型AI，協助企業掌控AI代理、資料與Token成本 - iThome",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9maEJaRFk3ZFJlN0gyZ0trTWprSGlzb2stTGR6M0I4M0Uyd0NyRmphYVZ5d0hDZ1E3MjZkR3AwVlFXOHdiREVEbnFacw?oc=5",
+      "published": "Tue, 22 Dec 2026 16:18:43 GMT",
+      "source": "iThome",
       "impact": 0
     },
     {
-      "title": "科技熱議》監視器畫面揭祕！「吹風機」竟成了輝達晶片走私中國的關鍵工具！ - 風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wTXN2VHd2MFl5VWtoUDZHcy1VYnZKX0xaNzVINXRjdlN2Qm5pU05vb253cjdpR1JDVlhSR1laTU5WMmsySURWZGlLTy1Ldw?oc=5",
-      "published": "Tue, 22 Dec 2026 02:40:00 GMT",
-      "source": "風傳媒",
+      "title": "台股開盤／台積電跌20元！台股跌近400點 AI股熄火「4族群」逆勢突圍 - 三立新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pX3Rxc3V2dkpMNXdwWnhZM0RYaEllQ1FnS0paWG9mVlNaTng5bno3cTVjVGx2R3lmdDh1cEYyTXU5YzRtSkVZT24tYw?oc=5",
+      "published": "Wed, 23 Dec 2026 01:12:33 GMT",
+      "source": "三立新聞",
+      "impact": 0
+    },
+    {
+      "title": "台積跌80元台股暴跌1396點 耶誕行情大吐 失守3萬8千點 - PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmZrdmI3c28zY3ItVnhjNVpUeHluTzBoTmpKaS0yX2F2NE9HMFhfTVNEcHJGX1ZVaDBVdFExZDJCa1ZETnY3X2ZscHFBcDMxX0xIUGswZkU1bDBQbmhxb2g4d1BSN2VGQXdvUTJxSzN3VWIxa2lNYm5TWUZiU1pYWExTaTRxTlpfaGc?oc=5",
+      "published": "Wed, 23 Dec 2026 09:47:56 GMT",
+      "source": "PChome Online 新聞",
+      "impact": -1
+    },
+    {
+      "title": "輝達晶片違規轉運調查延燒！技嘉、華碩AI伺服器為何被美國盯上？ | 產業熱點 | 產業 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YT1pPRzBna0IyWHNaanNrd1F5LWR4cHZnYUpCSHVhRzVSS0c1WXRSSWplU2U5SWxHWlBvQmZ2YjhqazJrYU1RbkFpSWhxcFJXb0N5bTVuMWVWZw?oc=5",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "source": "經濟日報",
       "impact": 0
     },
     {
@@ -81,17 +81,10 @@
       "impact": 0
     },
     {
-      "title": "美國晶片出口管制懶人包》新法3大條款、10家台灣黑名單與台積電衝擊整理 - TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CcHEtNVFlamY3N1Z6WTR2SmsyYUFFYW5rUDNzSGpZbTFsbGpqZlY4OWk4X1lZekFYOEVkczVoWTA4VE81aWYxcHZfZmptUjQ?oc=5",
-      "published": "Tue, 22 Dec 2026 07:26:00 GMT",
-      "source": "TVBS新聞",
-      "impact": 0
-    },
-    {
-      "title": "美股年底千億買盤進場！台股站上月線，鎖定五大主流與跌深 AI 供應鏈 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLT1BPTXAwUXpudTRBVVkzNXdqUWp6TGdHRWc2eldqZVdySlh1T1cyQ3dMb2pOQnlLMVFuQmY5MFpzQXdwRklwejBmWk9rQzQ?oc=5",
-      "published": "Tue, 22 Dec 2026 03:12:27 GMT",
-      "source": "鉅亨網",
+      "title": "廣達AI新掌門人揭密 宏達電主管變身輝達AI超級電腦推手 - 民報",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBZmg3dmpROEFVWWJCbXhkS3lFOHRaT3JIeGhJWDN6WURDVzRsZUZRT1ZHaVNzTzBabVlrUW9DSnhfcFV0anFJS1E1ejNrZW0ybTZoaVhVOE1WdXcydEF5Z1l6Zlc?oc=5",
+      "published": "Tue, 22 Dec 2026 07:13:51 GMT",
+      "source": "民報",
       "impact": 0
     },
     {
@@ -102,10 +95,17 @@
       "impact": 0
     },
     {
-      "title": "輝達AI伺服器SpaceXAI躍大買家- 日報 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vVXo2UWphSnJCM2hKcnhWMzhEeTFlSDVoTTNBb01mTDR0R3JLZjM0TW1fU3IwTVhJOHVkX3RERkZTNFljVDhJSlVEcUVnOG1UNWpub3MxSjYwVlE3dUg4?oc=5",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "工商時報",
+      "title": "Nvidia 重審 AI 伺服器出貨，引發審查時程和資金鏈疑慮 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EOW1xY3VsZVI3TUhpWUZ5S0w0eHpKbnJJX0dWT0JNd2pycVc1X0haUjYyVnJPejU0LUQ3dzkxdkxhOUxDQUttOWdfbkdydW9VcFlMOEl6X2ZMNnhrUWYxWEdTZ05pVUJlNHNR?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "TradingView",
+      "impact": 0
+    },
+    {
+      "title": "美國會通過晶片管制法案 專家憂削弱美系AI晶片需求 - Rti 中央廣播電臺",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sRUMzZGgxekJ1YmtXTmdxeGlyNFpMeVAyRXhISHAyN3dWaVdzNEZ6QllxX0xPYVM5Qjc2cHVqSlM4b1pFd2syelhzeWQ5UVc3UUxQMjB6T1g?oc=5",
+      "published": "Tue, 22 Dec 2026 03:16:55 GMT",
+      "source": "Rti 中央廣播電臺",
       "impact": 0
     }
   ],
