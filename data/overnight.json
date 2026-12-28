@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T01:16:01+08:00",
+  "updated_at": "2026-12-29T04:53:59+08:00",
   "bias": "中性",
-  "confidence": 54,
-  "score": 0.7,
+  "confidence": 50,
+  "score": 0.0,
   "markets": [
     {
       "label": "S&P 500",
@@ -25,87 +25,87 @@
   ],
   "headlines": [
     {
-      "title": "【即時新聞】緯穎受惠AI伺服器專案放量，投信連買力挺股價大漲逾8%攻上1675元！ - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWm4xdXFxbDNqazFOM3R0bzFNWDFpVzZJY1Q1LUNVemhqRER5cGtKYjZEMGpsbzFXRnJxN1dYbDljYjMycVNHQk9wZGFSckx0YTlBcXV1TGF6ZHBudUM5NEF0c3AzaG1BcHZwcWc0eGJzX1RjZERzTjIwVDNrTEtkWXZLQXNqcVc1V1pQOHR3U0s?oc=5",
-      "published": "Thu, 24 Dec 2026 13:44:31 GMT",
+      "title": "Vera Rubin與客製化晶片 帶動台灣AI伺服器大廠2027年成長 - TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DQkdqYktkRTlQWE1mdWt1ZGttRVNSSS1xd2ZmMzR3MGVUejJCeHREUm9lSUF4TVNqcVladUg5dl9ua3hfNWZSSWRNVlpEQQ?oc=5",
+      "published": "Mon, 28 Dec 2026 09:26:00 GMT",
+      "source": "TVBS新聞",
+      "impact": 0
+    },
+    {
+      "title": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNQ3YzeThWM3Nwa0otTEJKNU9XLWtfTjhPUGtzemNMbkcwWlBkQUczQzZhYkpjaU41THJGUElpQlhVZXdiaWFQaFNFNXc1ckE5OEVNOHpvaXY0TVJhaXBGTFBIamZMNjBxVDZhanB0ZlRmS3NrbXFfd1M0MldLS1VlV3ktemNyRzJEYmVxU280TXJLN0JTSFJLZ1dMdXpkdkV5d3pJcV9oZnhJYjFZckhiSGtoVjFMSFBlaFJRQ2cxTGF4bGJSeTMtWXVSa3I5dl9Mb1NjTGhlWlo0R1NFb1Z1dDQ0eVNHNmpkNWtGRkxBeng1SkU0VTdIaGtqUW1YMG9pSFZ4R1NVN3RlZDZrNEZJSkJTMlI5a09tVzRvcWFSaHUyVjhUMWdMUVFCQUxzU0oyZENWaERrOXludFhWRlUzRDJYMF9ESm5FZWdnWEdESG5lazRoeDh5WU00cTFoUUplMFBJVXhWUWV6bVlPZlBtb3l1QVcxTmk2cUs1enpoaEVLMnY2aDg0dzZhZmZkMmZMdWRoREpSa1d1ZzV6cER2ZkFVSXEzOFFJUTE4MzM5UGtRdWs3bW15UnM3YktwY0dkeGFYN0ViZmFQbk5zdUotOEQ1ZEcxLXpZTUZaZWR1WU0yOFI1a2FWSWF0bTRzR0ZjU3JWaXpURHNJZw?oc=5",
+      "published": "Fri, 25 Dec 2026 22:50:00 GMT",
+      "source": "Yahoo股市",
+      "impact": 0
+    },
+    {
+      "title": "《美股主題週報》散熱，至關重要—VRT、SMCI、HPE - 台視全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHRpVDFiUHV1aHBBcDBhc1R6cUFOT2NoYVZNWkppNXRISTNBQkJ6V1QtLVZ0eVlnZ2ZOTGplYVJPVGdWX3IzZ3A4X1lldkZXSE9mVldzSW9VaGM2UVZPaWtTR0ZSN1dnVWRJUVRXZHdPSTdtR0xKd2lweUhhb2RIVjZIdEZCMTVOLXRmaklLNnpVUQ?oc=5",
+      "published": "Mon, 28 Dec 2026 09:16:59 GMT",
+      "source": "台視全球資訊網",
+      "impact": 0
+    },
+    {
+      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停 - 聚財網",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZZk10RlBVNWFIUDg4OGIwZ1Y1X3liMHNJY2M5bjRUNlE5MDQwb3hKb2gySmJTNGVvTTdWX3kyWExsaERFRVJFYVNrdnQ?oc=5",
+      "published": "Mon, 28 Dec 2026 09:01:00 GMT",
+      "source": "聚財網",
+      "impact": 0
+    },
+    {
+      "title": "駭客鎖定AI基礎設施 逾3400台伺服器遭惡意軟體入侵 - 商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPcEFtQUY2UXFiSE1rSjdKd2lkSGFzb0FDcEZHbDduWVA4VGU5d1RRYU1LSEVkYUpqSXpKdTZyN2thWDhHOHVLM1l2ajhpcGJyVl9BTVN5U0hzYXZtUF9wTkpVWDdFMUtTUFl4SjFqeHM2YnJfNXRuazVSN3M5dzFFRlBMZ2xYdEpYSFBxZUZudTJabUhrY0xWcjFhMTBsdDU0c3puOUQwbEJWc21TYnBCZzB3NzdTNVBQTmdfMFVpejh4a3NBWW85ckVXN2xyRmVVS1RCLXFIUlVXWDF6YmsxbWlITG9iR1BUT3VqNHBoMzhoX0RxY2ltSThna1VFaUVrbzJ1TTdkZlZzaUZRVHlFX1VwT0JZUzU2dmF2cU1jQ3RzTnNfMVRZVi01b0hRS3B2RkN2eEs2SnZ2dHFYMllndzRmNlFMbEdlcU1LWFJoRGlDdnZuaVRjSGRmc0Q4X2c?oc=5",
+      "published": "Mon, 28 Dec 2026 10:35:49 GMT",
+      "source": "商傳媒 - SUN MEDIA",
+      "impact": 0
+    },
+    {
+      "title": "【即時新聞】台積電受美中晶片戰升溫影響，盤中下跌25元暫報2095元！ - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnFmVDRpRjNuNGZYejEyZm40d2s2UmxCOUV4bnc5Q3YwRFVtQWxjWFpsWmExMDJYUVUxa0R3Rll0YkxQWERNMTBvamd0c01nMHhmNHNvc0lVTWhXSUtTRjdqU2NTbnE0NkduTXBhZEZ2YUMxejFiMU12aDZ2QXl2XzZhQkYzX1k4UW02dXE1enc?oc=5",
+      "published": "Mon, 28 Dec 2026 05:44:42 GMT",
       "source": "CMoney投資網誌",
-      "impact": 1
-    },
-    {
-      "title": "NVIDIA開始量產高達128核EPYC 9006 SP8伺服器CPU，合作夥伴預計2027年上半年出貨產品 - Cool3c",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nOWc2WS1OYkZHcFVsSVdYeElnN2g1Rjdyc2h6MWpnWXNUZ3lMdGRCSmhlZnJLTk81MDJ1TzNBc2NOX19XOGVxcFdfSDZJZw?oc=5",
-      "published": "Thu, 24 Dec 2026 08:04:00 GMT",
-      "source": "Cool3c",
-      "impact": 0
-    },
-    {
-      "title": "美晶片管制趨嚴！4大機構點名AI股下一步 - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93bTlNUHg2TmZST3FrUGw1dWVlWFFZUzBzRzQ1S1JacGFGWmtXNk1XalhobG01UXBKZDFsMkQwSFg4cjVNT1FSQXRFQQ?oc=5",
-      "published": "Wed, 23 Dec 2026 22:04:10 GMT",
-      "source": "三立新聞",
-      "impact": 0
-    },
-    {
-      "title": "HPE攜手NVIDIA推進代理型AI，協助企業掌控AI代理、資料與Token成本 - iThome",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9maEJaRFk3ZFJlN0gyZ0trTWprSGlzb2stTGR6M0I4M0Uyd0NyRmphYVZ5d0hDZ1E3MjZkR3AwVlFXOHdiREVEbnFacw?oc=5",
-      "published": "Tue, 22 Dec 2026 16:18:43 GMT",
-      "source": "iThome",
-      "impact": 0
-    },
-    {
-      "title": "Supermicro 推出支援 VAST AI OS 的 1U 全快閃 DBox，為大規模 AI 與企業工作負載提供近 3PB 高效能儲存容量 - Supermicro",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWFEODFXVWY2WVdCOTZGT1lmeld2RTFuMEdPOW14OEltaW9oY0U2cVBISE9xUTlWSWhwZlVZRXBRUWs0cTRFTC11QWhzS0JycWNtR3lzU3ZyWFp6eW5ROVF6Mi1kVWhVamVySUc5N1NQTkVfb2VjazhGWk9TRnlURUt5VjdtX3pYclhhdDNacWR1SXduRVdLZ2NkeFZFUWZNN3Z3UmoyS3lJeXI3dV9zRzVCYlBmQkNIV2wySXV5TkQxRVZ6MTNUdmpVNXE?oc=5",
-      "published": "Sat, 19 Dec 2026 11:32:08 GMT",
-      "source": "Supermicro",
       "impact": 0
     },
     {
       "title": "輝達晶片違規轉運調查延燒！技嘉、華碩AI伺服器為何被美國盯上？ | 產業熱點 | 產業 - 經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YT1pPRzBna0IyWHNaanNrd1F5LWR4cHZnYUpCSHVhRzVSS0c1WXRSSWplU2U5SWxHWlBvQmZ2YjhqazJrYU1RbkFpSWhxcFJXb0N5bTVuMWVWZw?oc=5",
-      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "published": "Sun, 27 Dec 2026 08:00:00 GMT",
       "source": "經濟日報",
       "impact": 0
     },
     {
-      "title": "1分鐘讀財經》AI股災！國家隊抄底10檔曝光AI伺服器明年出貨不妙- 財經 - 中時新聞網",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zZ1RDdkNkMlY4NVRGcnRrM0RFX2x3V0Ywb1hqUmpBYXhGdk83M0RlbmlLT185bFlhcGxSZ1RZcVVMVlVCbXhLZ21zV29Fc3Qzb0JEZUkzNmQ3MmpzaTFVc3VnYVh2cWgweUlnNWx3?oc=5",
-      "published": "Thu, 24 Dec 2026 00:30:36 GMT",
-      "source": "中時新聞網",
+      "title": "新加坡起訴 Megaspeed，指控它合謀非法轉移 576 台輝達晶片伺服器 - 硬是要學",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmk5c0d0VlVJdGg2MVdLcVlzUGJ0SU9wSUF0UzN0TThSYlhyRVkyT1Z5ZGdRSzJFaFVOMFJrNVFJLUFMaVpfV0YzN1J5YmxpV2lpdExqVkplQVdNWFFlb3hnUHhoUkptdmRnckVmMm1ONTB0dWpEUmhHSFJQdk95UHRDeWtfWW9y?oc=5",
+      "published": "Mon, 28 Dec 2026 08:43:05 GMT",
+      "source": "硬是要學",
       "impact": 0
     },
     {
-      "title": "【最新消息】低軌衛星訂單到手，「CCL廠」大漲重返500元！-起漲K線 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSG1odHNRREIwRGRnM1gwaVRGM1UwTkcxMkNzM3ZleUhDNHlUT3lybTlhOXBFUWFkQThSdUpsRW15bkYwMjlaVFRtYUdIellIU1hTVlViNmhCbWNzNDdwQXo4UGFHWlpOdGtoUlpxMExZRUdIVFpyeF8wUWVTU19HalEtbkg?oc=5",
-      "published": "Thu, 24 Dec 2026 14:58:58 GMT",
-      "source": "CMoney投資網誌",
+      "title": "新加坡警察部隊：Megaspeed被控合謀轉運576台H800伺服器，5人7公司同案，美方另案指控金額逾25億美元| 美股 - 鉅亨號",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LaHM4RDllTU5QcndhT3lGMmR6cW94ZHA5VGZvWDRyOUIxb2pIbXRCa2xMU0lVUURqYWZZajlSSWJPZURWc1RCNA?oc=5",
+      "published": "Mon, 28 Dec 2026 15:06:00 GMT",
+      "source": "鉅亨號",
+      "impact": 0
+    },
+    {
+      "title": "不只合作台積電！SK 海力士設立在台 AI 中心，鴻海等 8 台廠有望出線 - 鏈新聞 ABMedia",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fRmc4ckdpY1FSSndXbFpua3YtdUZQdmQ4NmFwTFAtLU1MM040cGplZERVbkRtbG96bXJ0SzlGNndnamtjUklfY1hQY1FfN2c3ckQyU2Nn?oc=5",
+      "published": "Mon, 28 Dec 2026 10:16:09 GMT",
+      "source": "鏈新聞 ABMedia",
+      "impact": 0
+    },
+    {
+      "title": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQTTllbXExZzg2UnNodW9SS0FhampPU0VZN0YxQ2xvVzlPOENCckM4dUJtSzl2RkRRdzBjbGc1azQ5aHlCX3JTUnZfTm9TdGNXNnJJcVVFRmJzbWJfSGV4T0w2Y09Sd0dTRXhrdEw0OTRHcTc3RWN5TDhRRXBpS2Vjakt4ZnJ2dlk0WmtMZ2pQd0JWUjViX1BPYWRuM0N5dWY0VE0xREliVUNoSTZQUzZ4ZnZ4Q1JWQjVydHdVNEQwRGhkQ25WQWhEY3VLSjdHRW1KOF9aSFc4dWlVTEloMTYxUnhBSXRfRFlodHJPcFF6Ukk2YUNOS2JjOU5uWDY0RGFGVlV0NXhlVkxvT3RXVmRYU19YM0lheTJwSmZuVjNLcDBrQmJNRlVxbHZ1a2NUNTI3TVR1cXM1REhkUHE4cFNHcmFVRFRqY29LTWdoZGkzeDFhdHRaMC11dkU5aUtSeXhzenpWN0loeW02RFVRYXFVSVY5SGpUbk1RSDViemYwOHRESXNrZGFZQW5nTVZlMWdTeFBiejR1MWx2dHAydjQ0MnNNYzhRWmdQZzA4OS1BeExsSWhJWmwta2toOG9YMjhtX1o1MW81WVNxVHRGOFF2MnBGbkRua1RFLWlIRTdaVTh2UU1RaGhLakJZSllwRWRva2ZUaW5fSzQ4T3REZmdjejhHNnZpTGFzbU9XOGZ3X2ZPc0JKQXM2b3ZLYnRqMXVXQmFIbV9mU0tfbWMzcG1MdVpReGVwOERzWkxHZkdtRTdVZ1ZETTRjd09YNEVSMVhVVThqLVpiRU1oOHltVExPaE0yU0lyWlFUUjQyeUxGdnp1eTFzTkdVc2tpOTBhZnpCZTR5QlNxcw?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "source": "永豐金證券",
       "impact": 1
     },
     {
-      "title": "外資狂砸252億掃貨！「這AI伺服器大廠」狂飆逾8% 1513家紅通通| 財經 - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52TzdZaVZXUm4tcU5mR0U0TDktT3IwcGRpeEVuWXg3eS1TYTdOUGZ3cGZ2aDY2cTVSY2YxWXNpdnI1MFZfRE9OWg?oc=5",
-      "published": "Thu, 24 Dec 2026 07:37:00 GMT",
-      "source": "三立新聞",
-      "impact": 0
-    },
-    {
-      "title": "【即時新聞】華碩迎AI伺服器擴張紅利！全球網通產值估達2798億美元 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTRjdEE2dTFUaHhfb1dRVDZHUHJqUUZ1cjNHVF9yN0p1djR6OTF6ZUJmNF9UazNhSTR1VHREeTJRbUttYndVZkJkeUtHNi1ySGtJN3M3amZ5ZHVaVVpSZklvWGttemg3UjlZVWpUakZmNDNMeUZidFVBcHJCZkQzbnpLT1hzck1NakJRZjk0OVE?oc=5",
-      "published": "Thu, 24 Dec 2026 08:43:37 GMT",
-      "source": "CMoney投資網誌",
-      "impact": 0
-    },
-    {
-      "title": "【13:24 即時新聞】金像電(2368)盤中走強，AI伺服器題材再受關注 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0NzX2h3VE56RjFJckI4QV9UMldhSEdjd3dCYXlTdWJlTnhiU1I4N0xNVG5pWFBNbWJzVEFKbk1vQ3pjYVUwdG1IelVESnRLdHdqS0pzMmZONEtFYlhOWE5nQ09YMUF2cWY2Ylc4aFBweHB1b3JEV2hmQmdRTm12UllEdkx2NDgxeTZyZ0t3?oc=5",
-      "published": "Thu, 24 Dec 2026 05:25:23 GMT",
-      "source": "CMoney投資網誌",
-      "impact": 0
-    },
-    {
-      "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcWRmTXhub01sNnFqMFktUHBiakN1Zk80Rll3V0k2S0ZERG1vZ2NxT3pJdzEtazUwd09JQ2xOSXJMSlNVclRZSGZZMEJLVmpweEFQNWlZMnM5dEdZbjFHakdwemc5OVZoZTVpNzZpcEZCTlRVR1FPOUZWcGNDSlZxV2V0MlhoRmZTM1U5bktB?oc=5",
-      "published": "Thu, 24 Dec 2026 05:15:30 GMT",
-      "source": "CMoney投資網誌",
+      "title": "TWA00 加權指數- AI伺服器成長下探，台積電二奈米產能翻倍- 股市爆料同學會 - CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96YkNBbFJpUEF6Wm9iOG5jcVk1VE5STEhaLXFhbGZDcTJiYzNwTXZROG9adDdGdEk5eGNuUHUzcUktUndXYmVOMlhNTVNXU2I0djZuUGFJRHk?oc=5",
+      "published": "Fri, 25 Dec 2026 09:03:21 GMT",
+      "source": "CMoney",
       "impact": 0
     }
   ],
