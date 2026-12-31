@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T04:51:51+08:00",
+  "updated_at": "2027-01-01T01:57:37+08:00",
   "bias": "中性",
-  "confidence": 50,
-  "score": 0.0,
+  "confidence": 52,
+  "score": -0.35,
   "markets": [
     {
       "label": "S&P 500",
@@ -25,10 +25,24 @@
   ],
   "headlines": [
     {
-      "title": "2027 AI PC 概念股有哪些? RTX Spark 引爆 AI PC 換機潮，輝達攜手聯發科重構個人運算新紀元｜股市話題 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxPTDVKZzdFdXVGUmxwTWlrZmZiNmNXTXJySDhzVlZvamR2RW1sQUJXaVZxeHlVeTlCd25ra2M4RGFPTDdYUUtkOTR0djRicndjVU5NbU5sN0Z0UmlhMmMtUjFPQzRIMVF2OFJFX3V1X25TTUpNSk5pSkwxeVpqblZXV1BWZUFpUHdIcFlvLVltNVAwb0xsV1B5bXVMVlVKWWI4dUZ6NnhIRVRKdEF6ZGdHTGJrUnJlSER5RndrTExmWFNnNUlHV3VCR3hkYUNrZ3ZVTDVpOXR5b3hoVDBjalJmOHgtaktfakx2ek44NDg1RldRYWxiWm5DcVBsMmZQeW8wdEFSLVczaElKQzZmWGlUaDBkTHo4NE83aFIyNnp0bkNPVlc3WHp4ckh6emRBZ3pCY1BrVFpiY3Fnb0h6dUZ3SnppUzhZRzRXWWFFSUxxWVpEeGZqUHRoVzJBOW81NGhiZDJfZDZ3eDlOZG10VFFYaU5FeUl0RzEzUENZVV8wVVFWWlNpcVFSQndoZHE3NDFkOUdYUDZselVFcGJvVmo3emtfYmZSaUZPMUNSWTNqMmFfdHItLVdzemYySkc3OW9zV2RYb215cmxXdEh1cE4zSUk1SUlPeWx5eEYtZjhza0ZCVDdRekV4UXhtTEZ0SURrR05xaUwxUERGM1I3U1ZPQVh0UGxyUDN6Ty1KQ2JrazlYc3dQeDFQdFowVQ?oc=5",
-      "published": "Wed, 30 Dec 2026 08:55:45 GMT",
-      "source": "永豐金證券",
+      "title": "王文洋砸400億卡位AI伺服器材料鏈 父女身價衝4150億 - 旺得富理財網",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lT3VqbFlCVVBnSXdnNGt5cmFhR0xDb0tfdkFZX1ZEY1lWWlpZUHRkaWowTVViVzZNenRfNVZnNjdZUFEydC1meVpNWEpWLTk1OVdlRGJfQlFSblMyaVowLUdKcEZjUVNrb1E?oc=5",
+      "published": "Thu, 31 Dec 2026 12:16:36 GMT",
+      "source": "旺得富理財網",
+      "impact": 0
+    },
+    {
+      "title": "〈2026封關〉AI伺服器撐腰PC產業 華碩年漲46.2% 微星、宏碁年線雙雙翻紅 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WMVJpb1h0WVBlb3JuTnJNVnBUTzVfc080cTVKZkJZSmRoTDFiM3NGYkI1RUI3UmZ6a1JIbmNjZHZBWGg0OWF4ZDhLU2RnYk0?oc=5",
+      "published": "Thu, 31 Dec 2026 09:40:03 GMT",
+      "source": "鉅亨網",
+      "impact": 0
+    },
+    {
+      "title": "輝達AI伺服器新液冷專利曝光智慧噴嘴精準鎖定過熱晶片- 科技新聞 - PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjd5UXloQnBRNk11cy0zMnpjWFJDNnFCazZGWmJIcE1WYWRFRmxNU2MwTXpwTDZuUTh5MUI0UG5DMFN6b0dxYmZseGhyUmo0RmF3WnpIcWt6bTdfNjZkeHRZbkRsLXlneTM2MElNSW4tRGp6bW45bTdYWUt2VkZPZGZGR2lGZjN1Unh3Sg?oc=5",
+      "published": "Thu, 31 Dec 2026 10:40:44 GMT",
+      "source": "PChome Online 新聞",
       "impact": 0
     },
     {
@@ -39,6 +53,20 @@
       "impact": 0
     },
     {
+      "title": "台積電訂單滿手背後的資本密碼：八大 AI 巨頭背負4.3 兆美元影子負債｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTDhXTkVhYzBXeHhESk1HMjhoNlV6NDRXSDE4WXpiYVJiTW9ON3JwTEpMUEprbkNDWlIwSHZNVFVOOWRrenI4RjloUTFmVFJLUjA4U203M0FmNHFELVl5RWljWDJrZ3ZsendTMmtmLVlZcERNTDA4SzdKZll1SGw1cGMzcFZiSTdMNzBxaDFYTWt5MGlCSUF4Z2FmWEJjSm1vV3BISzRlWGs1cmdSNlNPOHNuUDd4LUNhUUJmR1Y2cTB1bHhpVHVKalBweUtCLUxyMmhZeTRWYjREVzJESmtMcFpQQkgzaTJ1eklad0s4MW9sM0gtR2hqVFdPWi05WjZ3ak1ZLVJWQjNXclVGaTNBd0U3YzFvNHFJMFlRZUxIaHNTeTRWSUlXRVNUb1BzOGhrRXBmQ29ZZnRtTFhqZFZSblN0amhuMEd6QXNTaVFEQUo4Zldic2REUjFLSWJUdHdJa3FGSWJiVjdfUXNaZEdJb3V5bnFXWXFGZFphNEo1Y3pDZ3QxcVFwaTFVYjRrWVpGZWZLQUU1RENLQlFlaHQ2b2tmMXlxQVdKVDlIQzEyTjJKbmtzQzA5OFFjaXF2QkI3Y0wxSW9ZODhva01CYUhsWWY5OHJjVGFXMWVuazZBczkzWTVZNzJuc1Z2T3ZDeTNOcWdYbUp2YVVMWlA4Y1pR?oc=5",
+      "published": "Wed, 30 Dec 2026 03:56:13 GMT",
+      "source": "永豐金證券",
+      "impact": 0
+    },
+    {
+      "title": "哪邊熱就開噴！NVIDIA 散熱新專利：以 AI 控制可旋轉噴嘴，精準直擊發熱源 - XFastest News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdnA1OE56cFQ1VkQwWWd6Sk9ycE5PbW8wa19EU0xnb2lFdU9tdXBZWE83U0VZQVEtdkJrOWVoWnozQk5DUTBnNmxPRGdWUGNFOEVYMk51T0txdUVHZ1A3b0FDY0QxX2JSdEVaS29nc25SbWx3MWlOZVlEeU1FMmpscWRDZVRMTDFyYTNvSHZSQ3NPYXRiUVdKeHdKZEpjS2ZzYTJoQl9DcGpCdFhuMkFwd25IUGxLelJEZmxncm5kQUhkMnU3MWxVTkc2RGpqY0NuX3ZZSG8zQjNVUVFJV216MFBSblg5Tlk1UmZ0dA?oc=5",
+      "published": "Wed, 30 Dec 2026 21:17:41 GMT",
+      "source": "XFastest News",
+      "impact": 0
+    },
+    {
       "title": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNQ3YzeThWM3Nwa0otTEJKNU9XLWtfTjhPUGtzemNMbkcwWlBkQUczQzZhYkpjaU41THJGUElpQlhVZXdiaWFQaFNFNXc1ckE5OEVNOHpvaXY0TVJhaXBGTFBIamZMNjBxVDZhanB0ZlRmS3NrbXFfd1M0MldLS1VlV3ktemNyRzJEYmVxU280TXJLN0JTSFJLZ1dMdXpkdkV5d3pJcV9oZnhJYjFZckhiSGtoVjFMSFBlaFJRQ2cxTGF4bGJSeTMtWXVSa3I5dl9Mb1NjTGhlWlo0R1NFb1Z1dDQ0eVNHNmpkNWtGRkxBeng1SkU0VTdIaGtqUW1YMG9pSFZ4R1NVN3RlZDZrNEZJSkJTMlI5a09tVzRvcWFSaHUyVjhUMWdMUVFCQUxzU0oyZENWaERrOXludFhWRlUzRDJYMF9ESm5FZWdnWEdESG5lazRoeDh5WU00cTFoUUplMFBJVXhWUWV6bVlPZlBtb3l1QVcxTmk2cUs1enpoaEVLMnY2aDg0dzZhZmZkMmZMdWRoREpSa1d1ZzV6cER2ZkFVSXEzOFFJUTE4MzM5UGtRdWs3bW15UnM3YktwY0dkeGFYN0ViZmFQbk5zdUotOEQ1ZEcxLXpZTUZaZWR1WU0yOFI1a2FWSWF0bTRzR0ZjU3JWaXpURHNJZw?oc=5",
       "published": "Fri, 25 Dec 2026 22:50:00 GMT",
@@ -46,66 +74,38 @@
       "impact": 0
     },
     {
-      "title": "北京觀察》上海要建「詞元工廠」！AI從賣模型轉向賣服務，改變智能遊戲規則？ | 田暢 | 新聞 - 風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OMUlmc3JWUkhfN0xyZGs0b2hManhBVXVubmdrWG1waTZZUHkwZm04SGtrb1ZOWjB3QmxtSFNVTFFydUE3LUhxN2JUaGJEZw?oc=5",
-      "published": "Wed, 30 Dec 2026 07:20:00 GMT",
-      "source": "風傳媒",
+      "title": "AI供應鏈是什麼？台灣AI供應鏈有哪些公司？從晶片、AI伺服器到智慧城市，完整解析上中下游 - 天下雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40ZlR0eTBxWDZMdFRQUGZYbGZvQ3ZVbVNYTDVsSmREN2JGc19XS05WZ2ZnN1FIM0FNYWVyYjFMT2gycG1KOHJ3T1dYWEtaajJjT0E?oc=5",
+      "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+      "source": "天下雜誌",
       "impact": 0
     },
     {
-      "title": "2026年十大熱門台股榜 台積電五連霸 - PChome Online 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbTREc1JZU0RSc0JkckJNMzJhaThTRTh3VnI0M1ppOThQOEdzazJRRmJRemEwdVlYcExmVG93VTgwY3l5ekxHaDYzV2pNcHpaOGVPeGhHMS1EM1UzRXZ0M3lwWTI2ZXN6dUZsYm42V19Rb1V1eGo0U2VaSXRiTFZTcGdDOHczU1BnRzFR?oc=5",
-      "published": "Wed, 30 Dec 2026 03:40:00 GMT",
-      "source": "PChome Online 新聞",
+      "title": "鴻海股價225.5元封關戰Fed鷹訊！輝達跌2.46%，AI訂單擋得住升息嗎？ - vocus.cc",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVVEZwOFd0cEJzb3NNNDJGcERqNG5RZWxmSW1KaEh4QVVOVzNVVThpdVhfRVdiei1KY0Z6a1F5QnJpbGpXUmUzYnRtR1hDMDUtNE5KVTlWdC16cFZCLVHSAWNBVV95cUxNY1J4WE5vZmZtejctdTNkR2w0bTRpbk1DVFFOUEZERUxJVkVDdnFYSUtDSjlBZGFRbW5ZdGtVWk13azYzZnZvV0VLMjZLYjQ0emlVd3NKSVRPYXEzaXpOX3RvNW8?oc=5",
+      "published": "Thu, 31 Dec 2026 01:11:25 GMT",
+      "source": "vocus.cc",
+      "impact": -1
+    },
+    {
+      "title": "Nvidia 出口限制收緊 AI 伺服器部署計劃受壓 - remio",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGkyMDdYRmJtR0dqRks1UUFLMVFfLUxzSUNFb0dEeWZCREQxM1hySVl4ajloR1VWTUowSmFKTG1tZThWN2ZrUG11eDl1RHZpc2RQQklmRUotLVJTRXZsSG8tNElwdHVBRk9EWmZ1ZTBkNXFYcW91b0ZRTVdqVVZDMFlZUHctanZKcVBZZXFCQQ?oc=5",
+      "published": "Thu, 31 Dec 2026 01:30:36 GMT",
+      "source": "remio",
       "impact": 0
     },
     {
-      "title": "TrendForce預估AI伺服器2028年出貨增幅可能降至約8%-財經焦點情報站 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVE9jbkM5RkNoVWVBVUhfcE0yYTM5aHpPSWJSd2owaUZEVS1Yel91T3N0U0hENy00ZkpHeEI5cVpEUF93Z3NfTW96MjRUMm9FNWEyUEd0YTJhOHBVY0VWNF9LQWRTWnNPd2ZBMTNHVXNLenZuQldGZTh0NkN6SlVIUWZn?oc=5",
-      "published": "Sat, 26 Dec 2026 01:07:41 GMT",
-      "source": "CMoney投資網誌",
+      "title": "Nvidia 新專利讓冷卻液「動起來」，派 AI 拿水槍追著熱點噴 - 電腦王阿達",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KNDZEdnF2MVZvSlY2NDBJbVpmLUJqWF9CSE4tMmxyaHhtZEo1UzVYenQ4c2E4Y3dJT0d5Xzh6VkpaeEdYMERZUFZhMTU4dl9FbUE?oc=5",
+      "published": "Thu, 31 Dec 2026 03:55:55 GMT",
+      "source": "電腦王阿達",
       "impact": 0
     },
     {
-      "title": "哪些台股最受ETF青睞？台積電、聯發科領跑 主動也愛奇鋐 - Newtalk新聞",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Wkh4TlhjNWZBbFl0MkJwZkZGNDRPU2VyWXZwbzBuSjI1eEticmg5LUZLNDVrN1VLTmxtR05yc082SWZlTjNabjdZeTVnSGlhUXpTV0puTWNaX0k?oc=5",
-      "published": "Wed, 30 Dec 2026 03:22:36 GMT",
-      "source": "Newtalk新聞",
-      "impact": 0
-    },
-    {
-      "title": "輝達加強台灣AI伺服器出口審查！外媒曝仁寶、華碩遭要求暫停出貨 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lN0szT0lJRmNhT0pIenRvbC15MlJQb3gyUzhWNGtsS3ZhcEM3Z01KajZhc0JJbEpvM2RoUW5lNm9wNGpCSFZFcUNwdnlNdUE?oc=5",
-      "published": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "鉅亨網",
-      "impact": 0
-    },
-    {
-      "title": "超微 EPYC 9006 SP8 伺服器 CPU 量產 擴充系列組合 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84MTFyaFp0UUJaa0RpbE9MR1BSemNmZ2dKOFZWSlJHbFJVRkNNVm9NemZ6Y24wUDVDVjc5ZlhsNUE3UkxSeGZ0bFljcmJBV1V4Q1JzMXU5TjlPTFN50gFiQVVfeXFMTXRNZi1UVHI4RWFGOFRvVXBxQTlkLWszcDh1WE1YTkduQXUtSkFMbzNPOTE5bnphbHlzbVhTaVFmaHljWndqWVFmeDdvMGFRYXFJZWJJQjJabXlkOFVuTWd0S2c?oc=5",
-      "published": "Sun, 27 Dec 2026 08:56:17 GMT",
-      "source": "經濟日報",
-      "impact": 0
-    },
-    {
-      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停 - 聚財網",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZZk10RlBVNWFIUDg4OGIwZ1Y1X3liMHNJY2M5bjRUNlE5MDQwb3hKb2gySmJTNGVvTTdWX3kyWExsaERFRVJFYVNrdnQ?oc=5",
-      "published": "Mon, 28 Dec 2026 09:01:00 GMT",
-      "source": "聚財網",
-      "impact": 0
-    },
-    {
-      "title": "TWA00 加權指數- AI伺服器成長下探，台積電二奈米產能翻倍- 股市爆料同學會 - CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96YkNBbFJpUEF6Wm9iOG5jcVk1VE5STEhaLXFhbGZDcTJiYzNwTXZROG9adDdGdEk5eGNuUHUzcUktUndXYmVOMlhNTVNXU2I0djZuUGFJRHk?oc=5",
-      "published": "Sat, 26 Dec 2026 01:03:21 GMT",
-      "source": "CMoney",
-      "impact": 0
-    },
-    {
-      "title": "AI錢荒》帳上現金逾3.6兆 權王台積電也是台股現金王 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbVM4dlRoZDR0V1VPTTdoOVZPcU5FcjVwMGdPVUhNLUNSSHpRMUFWT0ozVVl5RzFFNExJUUxpTXJyRml2Tjl0OVpxdnltWXlieXoyMTVn0gFbQVVfeXFMT2hTVkFERDMwUTlONFM0M2NrclBQUVpFQ0dDTTl5REt1NXZNaWpnX0N3VlJOOER4VGxmYldMLTFqVjBTYk1qNnhFWkJEdXZEWW1fSWx6cmhQZUZORQ?oc=5",
-      "published": "Sat, 26 Dec 2026 21:30:00 GMT",
-      "source": "自由財經",
+      "title": "美股動向｜戴爾AI業務擴展超GPU伺服器，對沖基金第三季增持16.9% - etnet 經濟通",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUUMzUHFXcllGVVA5NHZ4c0wwcmtkT0hMVTRFazBaNFhoam12TlJQampOQnNlM0JsZzZpM010YW5fRVI4dEVabkM0S2ZxX2c1MmxUSWE3czFxamllZFhTYnZpLVlOeGwwbjZBdGNxbTVFU1JfUXNuVXdFLUpzandDRW1uM1RRb3hVcVV0bVdELXJwbWk4RmlrMG9KYmpibUhY?oc=5",
+      "published": "Thu, 31 Dec 2026 15:25:00 GMT",
+      "source": "etnet 經濟通",
       "impact": 0
     }
   ],
