@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T01:57:37+08:00",
+  "updated_at": "2027-01-02T02:18:55+08:00",
   "bias": "中性",
-  "confidence": 52,
-  "score": -0.35,
+  "confidence": 50,
+  "score": 0.0,
   "markets": [
     {
       "label": "S&P 500",
@@ -25,24 +25,17 @@
   ],
   "headlines": [
     {
-      "title": "王文洋砸400億卡位AI伺服器材料鏈 父女身價衝4150億 - 旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lT3VqbFlCVVBnSXdnNGt5cmFhR0xDb0tfdkFZX1ZEY1lWWlpZUHRkaWowTVViVzZNenRfNVZnNjdZUFEydC1meVpNWEpWLTk1OVdlRGJfQlFSblMyaVowLUdKcEZjUVNrb1E?oc=5",
-      "published": "Thu, 31 Dec 2026 12:16:36 GMT",
-      "source": "旺得富理財網",
+      "title": "盧特尼克聽證掀波、擬推 AI 晶片停用機制！Anthropic 傳洽 170 億美元融資激勵輝達飆 11.75%｜美股觀察 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxOQU1admxXTndQeS02VFhsNTZvTjJxbXc1aDhUMlI5VWFQeVRiZlktZkJhdXFrNjFSOERaMk9ZZXlCR0xyUU5WeDF1YUVsdTBHenV0NDJGR3BhU0RVdHFVb29xWGpIdUtEM0YtWTZaLXBHSUZRUGVsLThYRnh0bmZ4STl2dm51a05CNXdFVnQ3b3VMbFlRcDRabUI4eVJ4ckZDRUZQQ1ZKRUtmRWNsRk9TclQyWkpXOHRMT05FZFlWaEZWZlFCT0t0N29LeTVwZnJpcVJNUW80eFlRaVVpZGlTYnBJM3U3U1dzV19EUHdOdkVXOTRhcXpjZXM0YWxvRkhuRWNjX20wTkpJejFWUWRPTkZ4X2IzajBwVUxJZFRuYVg1RXl0WHRqMlloMGRyaXhXaEFDc2pQMjlscHkzaWRJRDNadDlwWXhMNGFfcXlsUXlZV3hZS1B5UU9OYTk1U2VHZGdJcVUwcVFZcUVKUnEwUmF0NEtpOTUxZkZCOHRNS0d3NUF1aHhZSjVfb3RUek1hUm94T090blZISWtrcnlUYUNkRHZJc1VyUWlzTVZVVlRGb1ZjQjY3eGJ4VnVDZ25fV052WmtDaUV0WlVUdE5sNXZGcks1M2lMaklMZzllQjZjQUZXSVJzeGpjY2NtNTRBZ1dEYXRUOFdJUENHRXdUMWNZLVJXNm5NZ1hCb3Z3OVotSHFzY285RVRwU1pvYXBHY3BN?oc=5",
+      "published": "Fri, 01 Jan 2027 11:59:24 GMT",
+      "source": "永豐金證券",
       "impact": 0
     },
     {
-      "title": "〈2026封關〉AI伺服器撐腰PC產業 華碩年漲46.2% 微星、宏碁年線雙雙翻紅 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WMVJpb1h0WVBlb3JuTnJNVnBUTzVfc080cTVKZkJZSmRoTDFiM3NGYkI1RUI3UmZ6a1JIbmNjZHZBWGg0OWF4ZDhLU2RnYk0?oc=5",
-      "published": "Thu, 31 Dec 2026 09:40:03 GMT",
-      "source": "鉅亨網",
-      "impact": 0
-    },
-    {
-      "title": "輝達AI伺服器新液冷專利曝光智慧噴嘴精準鎖定過熱晶片- 科技新聞 - PChome Online 新聞",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjd5UXloQnBRNk11cy0zMnpjWFJDNnFCazZGWmJIcE1WYWRFRmxNU2MwTXpwTDZuUTh5MUI0UG5DMFN6b0dxYmZseGhyUmo0RmF3WnpIcWt6bTdfNjZkeHRZbkRsLXlneTM2MElNSW4tRGp6bW45bTdYWUt2VkZPZGZGR2lGZjN1Unh3Sg?oc=5",
-      "published": "Thu, 31 Dec 2026 10:40:44 GMT",
-      "source": "PChome Online 新聞",
+      "title": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析 - vocus.cc",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IcEFiTmlaZTBhYnhlakIzNjhxcV93ak9hUno1eHpuNWtCYVV5UC1vS0t0UkFqSEdBbXNtcFVBbmtQdjRGU096ZXNCcWducGZuWnl3alFGbmNJZ1M4MmfSAWNBVV95cUxNMWJmTnVURUctaHVuQXZzTnhMWEwyMU9hVktxUjh4MnlFbmFvbjVVQXdieHdJc1R2N1dCcGx2eDNIZVhtWjBXcnZKSUdXWjhwRnk1SnNHYTZwRDRzOVNSS0ZNUzA?oc=5",
+      "published": "Fri, 01 Jan 2027 05:34:36 GMT",
+      "source": "vocus.cc",
       "impact": 0
     },
     {
@@ -53,17 +46,17 @@
       "impact": 0
     },
     {
-      "title": "台積電訂單滿手背後的資本密碼：八大 AI 巨頭背負4.3 兆美元影子負債｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTDhXTkVhYzBXeHhESk1HMjhoNlV6NDRXSDE4WXpiYVJiTW9ON3JwTEpMUEprbkNDWlIwSHZNVFVOOWRrenI4RjloUTFmVFJLUjA4U203M0FmNHFELVl5RWljWDJrZ3ZsendTMmtmLVlZcERNTDA4SzdKZll1SGw1cGMzcFZiSTdMNzBxaDFYTWt5MGlCSUF4Z2FmWEJjSm1vV3BISzRlWGs1cmdSNlNPOHNuUDd4LUNhUUJmR1Y2cTB1bHhpVHVKalBweUtCLUxyMmhZeTRWYjREVzJESmtMcFpQQkgzaTJ1eklad0s4MW9sM0gtR2hqVFdPWi05WjZ3ak1ZLVJWQjNXclVGaTNBd0U3YzFvNHFJMFlRZUxIaHNTeTRWSUlXRVNUb1BzOGhrRXBmQ29ZZnRtTFhqZFZSblN0amhuMEd6QXNTaVFEQUo4Zldic2REUjFLSWJUdHdJa3FGSWJiVjdfUXNaZEdJb3V5bnFXWXFGZFphNEo1Y3pDZ3QxcVFwaTFVYjRrWVpGZWZLQUU1RENLQlFlaHQ2b2tmMXlxQVdKVDlIQzEyTjJKbmtzQzA5OFFjaXF2QkI3Y0wxSW9ZODhva01CYUhsWWY5OHJjVGFXMWVuazZBczkzWTVZNzJuc1Z2T3ZDeTNOcWdYbUp2YVVMWlA4Y1pR?oc=5",
-      "published": "Wed, 30 Dec 2026 03:56:13 GMT",
-      "source": "永豐金證券",
+      "title": "AI供應鏈是什麼？台灣AI供應鏈有哪些公司？從晶片、AI伺服器到智慧城市，完整解析上中下游 - 天下雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40ZlR0eTBxWDZMdFRQUGZYbGZvQ3ZVbVNYTDVsSmREN2JGc19XS05WZ2ZnN1FIM0FNYWVyYjFMT2gycG1KOHJ3T1dYWEtaajJjT0E?oc=5",
+      "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+      "source": "天下雜誌",
       "impact": 0
     },
     {
-      "title": "哪邊熱就開噴！NVIDIA 散熱新專利：以 AI 控制可旋轉噴嘴，精準直擊發熱源 - XFastest News",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdnA1OE56cFQ1VkQwWWd6Sk9ycE5PbW8wa19EU0xnb2lFdU9tdXBZWE83U0VZQVEtdkJrOWVoWnozQk5DUTBnNmxPRGdWUGNFOEVYMk51T0txdUVHZ1A3b0FDY0QxX2JSdEVaS29nc25SbWx3MWlOZVlEeU1FMmpscWRDZVRMTDFyYTNvSHZSQ3NPYXRiUVdKeHdKZEpjS2ZzYTJoQl9DcGpCdFhuMkFwd25IUGxLelJEZmxncm5kQUhkMnU3MWxVTkc2RGpqY0NuX3ZZSG8zQjNVUVFJV216MFBSblg5Tlk1UmZ0dA?oc=5",
-      "published": "Wed, 30 Dec 2026 21:17:41 GMT",
-      "source": "XFastest News",
+      "title": "台積電訂單滿手背後的資本密碼：八大 AI 巨頭背負4.3 兆美元影子負債｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTDhXTkVhYzBXeHhESk1HMjhoNlV6NDRXSDE4WXpiYVJiTW9ON3JwTEpMUEprbkNDWlIwSHZNVFVOOWRrenI4RjloUTFmVFJLUjA4U203M0FmNHFELVl5RWljWDJrZ3ZsendTMmtmLVlZcERNTDA4SzdKZll1SGw1cGMzcFZiSTdMNzBxaDFYTWt5MGlCSUF4Z2FmWEJjSm1vV3BISzRlWGs1cmdSNlNPOHNuUDd4LUNhUUJmR1Y2cTB1bHhpVHVKalBweUtCLUxyMmhZeTRWYjREVzJESmtMcFpQQkgzaTJ1eklad0s4MW9sM0gtR2hqVFdPWi05WjZ3ak1ZLVJWQjNXclVGaTNBd0U3YzFvNHFJMFlRZUxIaHNTeTRWSUlXRVNUb1BzOGhrRXBmQ29ZZnRtTFhqZFZSblN0amhuMEd6QXNTaVFEQUo4Zldic2REUjFLSWJUdHdJa3FGSWJiVjdfUXNaZEdJb3V5bnFXWXFGZFphNEo1Y3pDZ3QxcVFwaTFVYjRrWVpGZWZLQUU1RENLQlFlaHQ2b2tmMXlxQVdKVDlIQzEyTjJKbmtzQzA5OFFjaXF2QkI3Y0wxSW9ZODhva01CYUhsWWY5OHJjVGFXMWVuazZBczkzWTVZNzJuc1Z2T3ZDeTNOcWdYbUp2YVVMWlA4Y1pR?oc=5",
+      "published": "Fri, 01 Jan 2027 06:24:06 GMT",
+      "source": "永豐金證券",
       "impact": 0
     },
     {
@@ -74,38 +67,45 @@
       "impact": 0
     },
     {
-      "title": "AI供應鏈是什麼？台灣AI供應鏈有哪些公司？從晶片、AI伺服器到智慧城市，完整解析上中下游 - 天下雜誌",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40ZlR0eTBxWDZMdFRQUGZYbGZvQ3ZVbVNYTDVsSmREN2JGc19XS05WZ2ZnN1FIM0FNYWVyYjFMT2gycG1KOHJ3T1dYWEtaajJjT0E?oc=5",
-      "published": "Tue, 29 Dec 2026 08:00:00 GMT",
-      "source": "天下雜誌",
+      "title": "輝達台灣員工涉轉口走私AI伺服器至中國 檢方起訴8人 - 商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNY3ZDWHRfN1RCRUlidGY4V1lBWWwtTHhmLWp6Y1lOc045ZmozQVpCbS1RTVVncUxaUnNybm1RZy1xdHVJdG5wLTdBV25vSmc0cmw5cVhfMUx2bFd6R3NIOE5lTW9xc1VoVlFjTnNxR1FkNE5wYWlqSEVvdlFqbU54ZU5SRVQyNWxtZGFYLUZwMnRNdGY5aGNGX1lfZGdSWVpzb2ZONV9tWTRvUEJDUkFhbXpfamg0OWdfcHU3RlJ3dmQtbi04N1ZMLU9kTjQ2VkQwcXU4N1V3bmROTnN0UU1MZzZycFJpckFlVkltS2dxLUFGZ2xYVC1ydEU1bDRZbTNnSWJIMTVhdlhFejRBTHFqR1dIRFRiRGJSNUIzREdPaHFkeVZfSjFjRU9KQWdYdWgzdjdPY0g4LU1xeXhldFYzLS0yc01TVkZuOWtjQVRESGVYaG9xaEJCSTI4bzcyWm5VY0s4ZDBGVG1yZm5xLXlfN1RaQQ?oc=5",
+      "published": "Thu, 31 Dec 2026 23:23:28 GMT",
+      "source": "商傳媒 - SUN MEDIA",
       "impact": 0
     },
     {
-      "title": "鴻海股價225.5元封關戰Fed鷹訊！輝達跌2.46%，AI訂單擋得住升息嗎？ - vocus.cc",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVVEZwOFd0cEJzb3NNNDJGcERqNG5RZWxmSW1KaEh4QVVOVzNVVThpdVhfRVdiei1KY0Z6a1F5QnJpbGpXUmUzYnRtR1hDMDUtNE5KVTlWdC16cFZCLVHSAWNBVV95cUxNY1J4WE5vZmZtejctdTNkR2w0bTRpbk1DVFFOUEZERUxJVkVDdnFYSUtDSjlBZGFRbW5ZdGtVWk13azYzZnZvV0VLMjZLYjQ0emlVd3NKSVRPYXEzaXpOX3RvNW8?oc=5",
-      "published": "Thu, 31 Dec 2026 01:11:25 GMT",
-      "source": "vocus.cc",
-      "impact": -1
-    },
-    {
-      "title": "Nvidia 出口限制收緊 AI 伺服器部署計劃受壓 - remio",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGkyMDdYRmJtR0dqRks1UUFLMVFfLUxzSUNFb0dEeWZCREQxM1hySVl4ajloR1VWTUowSmFKTG1tZThWN2ZrUG11eDl1RHZpc2RQQklmRUotLVJTRXZsSG8tNElwdHVBRk9EWmZ1ZTBkNXFYcW91b0ZRTVdqVVZDMFlZUHctanZKcVBZZXFCQQ?oc=5",
-      "published": "Thu, 31 Dec 2026 01:30:36 GMT",
-      "source": "remio",
+      "title": "哪邊熱就開噴！NVIDIA 散熱新專利：以 AI 控制可旋轉噴嘴，精準直擊發熱源 - XFastest News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdnA1OE56cFQ1VkQwWWd6Sk9ycE5PbW8wa19EU0xnb2lFdU9tdXBZWE83U0VZQVEtdkJrOWVoWnozQk5DUTBnNmxPRGdWUGNFOEVYMk51T0txdUVHZ1A3b0FDY0QxX2JSdEVaS29nc25SbWx3MWlOZVlEeU1FMmpscWRDZVRMTDFyYTNvSHZSQ3NPYXRiUVdKeHdKZEpjS2ZzYTJoQl9DcGpCdFhuMkFwd25IUGxLelJEZmxncm5kQUhkMnU3MWxVTkc2RGpqY0NuX3ZZSG8zQjNVUVFJV216MFBSblg5Tlk1UmZ0dA?oc=5",
+      "published": "Wed, 30 Dec 2026 21:17:41 GMT",
+      "source": "XFastest News",
       "impact": 0
     },
     {
-      "title": "Nvidia 新專利讓冷卻液「動起來」，派 AI 拿水槍追著熱點噴 - 電腦王阿達",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KNDZEdnF2MVZvSlY2NDBJbVpmLUJqWF9CSE4tMmxyaHhtZEo1UzVYenQ4c2E4Y3dJT0d5Xzh6VkpaeEdYMERZUFZhMTU4dl9FbUE?oc=5",
-      "published": "Thu, 31 Dec 2026 03:55:55 GMT",
-      "source": "電腦王阿達",
+      "title": "王文洋砸400億卡位AI伺服器材料鏈 父女身價衝4150億 - 旺得富理財網",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lT3VqbFlCVVBnSXdnNGt5cmFhR0xDb0tfdkFZX1ZEY1lWWlpZUHRkaWowTVViVzZNenRfNVZnNjdZUFEydC1meVpNWEpWLTk1OVdlRGJfQlFSblMyaVowLUdKcEZjUVNrb1E?oc=5",
+      "published": "Thu, 31 Dec 2026 12:16:36 GMT",
+      "source": "旺得富理財網",
       "impact": 0
     },
     {
-      "title": "美股動向｜戴爾AI業務擴展超GPU伺服器，對沖基金第三季增持16.9% - etnet 經濟通",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUUMzUHFXcllGVVA5NHZ4c0wwcmtkT0hMVTRFazBaNFhoam12TlJQampOQnNlM0JsZzZpM010YW5fRVI4dEVabkM0S2ZxX2c1MmxUSWE3czFxamllZFhTYnZpLVlOeGwwbjZBdGNxbTVFU1JfUXNuVXdFLUpzandDRW1uM1RRb3hVcVV0bVdELXJwbWk4RmlrMG9KYmpibUhY?oc=5",
-      "published": "Thu, 31 Dec 2026 15:25:00 GMT",
-      "source": "etnet 經濟通",
+      "title": "2026年，美股到底發生過什麼事？2027年還有上升空間嗎？ - 鉅亨號",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80NXQzODBkdHg5YjRlYzRVODVEWjRGclFEdHphc2NvM0N6TVNLRHJYYVBSTXJFX3hybjhXM29NTVR3NkJrTGtRdQ?oc=5",
+      "published": "Fri, 01 Jan 2027 02:01:18 GMT",
+      "source": "鉅亨號",
+      "impact": 0
+    },
+    {
+      "title": "輝達AI伺服器新液冷專利曝光智慧噴嘴精準鎖定過熱晶片- 科技新聞 - PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjd5UXloQnBRNk11cy0zMnpjWFJDNnFCazZGWmJIcE1WYWRFRmxNU2MwTXpwTDZuUTh5MUI0UG5DMFN6b0dxYmZseGhyUmo0RmF3WnpIcWt6bTdfNjZkeHRZbkRsLXlneTM2MElNSW4tRGp6bW45bTdYWUt2VkZPZGZGR2lGZjN1Unh3Sg?oc=5",
+      "published": "Thu, 31 Dec 2026 10:40:44 GMT",
+      "source": "PChome Online 新聞",
+      "impact": 0
+    },
+    {
+      "title": "黃仁勳疑成Nvidia晶片「後門推手」 Megaspeed遭控非法移轉576臺伺服器、涉資約1.618億美元 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkhUbGdOWE5MaVZkcGlGMklJZzJGa1dOUzNfU3UyYjR5SlotajNWd0RlY1VBXzVaTlRYdkpTNXkySGpYUFBHS2VpTHgxcEFtSGtuaG8xTzF5bWpVazRGb1ZiVWZROEw3NkM2YkFZNmZ2SVoxVHB4VHB5WTRTWHRvbm9kUFhXaFhDaDdKSGNR?oc=5",
+      "published": "Wed, 30 Dec 2026 06:48:08 GMT",
+      "source": "CMoney投資網誌",
       "impact": 0
     }
   ],
